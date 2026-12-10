@@ -1,0 +1,943 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project ReferenceZhangjingruMgbhe.xcodeproj -scheme ReferenceZhangjingruMgbhe -destination "platform=iOS Simulator,id=C77C9031-1D55-4C92-83DF-0300CFC22F42" -derivedDataPath build/DerivedData -resultBundlePath build/PTRFinal4.xcresult "-only-testing:ReferenceZhangjingruMgbheUITests"
+
+Writing result bundle at path:
+	/Users/bioc/rea-factory-workflow/projects/ReferenceZhangjingruMgbhe/build/PTRFinal4.xcresult
+
+2026-12-10 12:54:57.728 xcodebuild[28657:29054645] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-10 12:54:58.094016+0800 ReferenceZhangjingruMgbheUITests-Runner[28673:29054763] [Default] Running tests...
+Test Suite 'All tests' started at 2026-12-10 12:54:58.465.
+Test Suite 'ReferenceZhangjingruMgbheUITests.xctest' started at 2026-12-10 12:54:58.465.
+Test Suite 'PTRAppUITests' started at 2026-12-10 12:54:58.465.
+Test Case '-[ReferenceZhangjingruMgbheUITests.PTRAppUITests testPTRARDemoFlow]' started.
+    t =     0.00s Start Test at 2026-12-10 12:54:58.466
+    t =     0.04s Set Up
+    t =     0.04s     Open com.translation.offline.mist
+    t =     0.04s         Launch com.translation.offline.mist
+2026-12-10 12:54:58.704 xcodebuild[28657:29054645] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-10 12:54:58.705 xcodebuild[28657:29054645] [MT] IDELaunchParametersSnapshot: no debugger version
+2026-12-10 12:54:58.730 xcodebuild[28657:29054645] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+    t =     0.65s             Setting up automation session
+    t =     0.87s             Wait for com.translation.offline.mist to idle
+    t =     1.99s Waiting 8.0s for "跳过" Button to exist
+    t =     3.06s     Checking `Expect predicate `existsNoRetry == 1` for object "跳过" Button`
+    t =     3.06s         Checking existence of `"跳过" Button`
+    t =     3.14s Tap "跳过" Button
+    t =     3.14s     Wait for com.translation.offline.mist to idle
+    t =     3.14s     Find the "跳过" Button
+    t =     3.15s     Check for interrupting elements affecting "跳过" Button
+    t =     3.16s     Synthesize event
+    t =     3.46s     Wait for com.translation.offline.mist to idle
+    t =     3.52s Waiting 5.0s for "ptr.home.translate" Button to exist
+    t =     4.59s     Checking `Expect predicate `existsNoRetry == 1` for object "ptr.home.translate" Button`
+    t =     4.59s         Checking existence of `"ptr.home.translate" Button`
+    t =     4.63s Checking existence of `"ptr.menu" Button`
+    t =     4.63s Tap "ptr.menu" Button
+    t =     4.63s     Wait for com.translation.offline.mist to idle
+    t =     4.64s     Find the "ptr.menu" Button
+    t =     4.65s     Check for interrupting elements affecting "ptr.menu" Button
+    t =     4.66s     Synthesize event
+    t =     4.95s     Wait for com.translation.offline.mist to idle
+    t =     4.95s Waiting 4.0s for "ptr.sidebar.item.arPTR" Button to exist
+    t =     6.02s     Checking `Expect predicate `existsNoRetry == 1` for object "ptr.sidebar.item.arPTR" Button`
+    t =     6.02s         Checking existence of `"ptr.sidebar.item.arPTR" Button`
+    t =     6.07s Tap "ptr.sidebar.item.arPTR" Button
+    t =     6.07s     Wait for com.translation.offline.mist to idle
+    t =     6.07s     Find the "ptr.sidebar.item.arPTR" Button
+    t =     6.09s     Check for interrupting elements affecting "ptr.sidebar.item.arPTR" Button
+    t =     6.11s     Synthesize event
+    t =     6.40s     Wait for com.translation.offline.mist to idle
+    t =     6.40s Waiting 6.0s for "此设备不支持 AR 实时翻译" StaticText to exist
+    t =     7.48s     Checking `Expect predicate `existsNoRetry == 1` for object "此设备不支持 AR 实时翻译" StaticText`
+    t =     7.48s         Checking existence of `"此设备不支持 AR 实时翻译" StaticText`
+    t =     7.50s Find the Target Application 'com.translation.offline.mist'
+    t =     7.55s Added attachment named 'ar-unsupported'
+    t =     7.56s Tap "查看演示卡片" Button
+    t =     7.56s     Wait for com.translation.offline.mist to idle
+    t =     7.56s     Find the "查看演示卡片" Button
+    t =     7.56s     Check for interrupting elements affecting "查看演示卡片" Button
+    t =     7.57s     Synthesize event
+    t =     7.86s     Wait for com.translation.offline.mist to idle
+    t =     7.87s Waiting 6.0s for StaticText (First Match) to exist
+    t =     8.93s     Checking `Expect predicate `existsNoRetry == 1` for object StaticText (First Match)`
+    t =     8.93s         Checking existence of `StaticText (First Match)`
+    t =     8.96s Find the Target Application 'com.translation.offline.mist'
+    t =     9.03s Added attachment named 'ar-demo-card'
+    t =     9.03s Tap "翻译这些文字" Button
+    t =     9.03s     Wait for com.translation.offline.mist to idle
+    t =     9.03s     Find the "翻译这些文字" Button
+    t =     9.03s     Check for interrupting elements affecting "翻译这些文字" Button
+    t =     9.04s     Synthesize event
+    t =     9.33s     Wait for com.translation.offline.mist to idle
+    t =     9.34s Waiting 8.0s for StaticText (First Match) to exist
+    t =    10.41s     Checking `Expect predicate `existsNoRetry == 1` for object StaticText (First Match)`
+    t =    10.41s         Checking existence of `StaticText (First Match)`
+    t =    10.45s Find the Target Application 'com.translation.offline.mist'
+    t =    10.51s Added attachment named 'ar-translated'
+    t =    10.51s Tear Down
+Test Case '-[ReferenceZhangjingruMgbheUITests.PTRAppUITests testPTRARDemoFlow]' passed (10.760 seconds).
+Test Case '-[ReferenceZhangjingruMgbheUITests.PTRAppUITests testPTRCameraSampleOCR]' started.
+    t =     0.00s Start Test at 2026-12-10 12:55:09.226
+    t =     0.03s Set Up
+    t =     0.03s     Open com.translation.offline.mist
+    t =     0.03s         Launch com.translation.offline.mist
+    t =     0.03s             Terminate com.translation.offline.mist:28679
+2026-12-10 12:55:09.283 xcodebuild[28657:29054645] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-10 12:55:09.286 xcodebuild[28657:29054645] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-10 12:55:10.363 xcodebuild[28657:29054645] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-10 12:55:10.363 xcodebuild[28657:29054645] [MT] IDELaunchParametersSnapshot: no debugger version
+2026-12-10 12:55:10.375 xcodebuild[28657:29054645] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+    t =     1.35s             Setting up automation session
+    t =     1.72s             Wait for com.translation.offline.mist to idle
+    t =     2.87s Waiting 8.0s for "跳过" Button to exist
+    t =     3.93s     Checking `Expect predicate `existsNoRetry == 1` for object "跳过" Button`
+    t =     3.93s         Checking existence of `"跳过" Button`
+    t =     3.98s Tap "跳过" Button
+    t =     3.98s     Wait for com.translation.offline.mist to idle
+    t =     3.99s     Find the "跳过" Button
+    t =     4.00s     Check for interrupting elements affecting "跳过" Button
+    t =     4.01s     Synthesize event
+    t =     4.30s     Wait for com.translation.offline.mist to idle
+    t =     4.37s Waiting 5.0s for "ptr.home.translate" Button to exist
+    t =     5.44s     Checking `Expect predicate `existsNoRetry == 1` for object "ptr.home.translate" Button`
+    t =     5.44s         Checking existence of `"ptr.home.translate" Button`
+    t =     5.48s Checking existence of `"ptr.menu" Button`
+    t =     5.49s Tap "ptr.menu" Button
+    t =     5.49s     Wait for com.translation.offline.mist to idle
+    t =     5.49s     Find the "ptr.menu" Button
+    t =     5.50s     Check for interrupting elements affecting "ptr.menu" Button
+    t =     5.51s     Synthesize event
+    t =     5.79s     Wait for com.translation.offline.mist to idle
+    t =     5.80s Waiting 4.0s for "ptr.sidebar.item.cameraPTR" Button to exist
+    t =     6.87s     Checking `Expect predicate `existsNoRetry == 1` for object "ptr.sidebar.item.cameraPTR" Button`
+    t =     6.87s         Checking existence of `"ptr.sidebar.item.cameraPTR" Button`
+    t =     6.92s Tap "ptr.sidebar.item.cameraPTR" Button
+    t =     6.92s     Wait for com.translation.offline.mist to idle
+    t =     6.92s     Find the "ptr.sidebar.item.cameraPTR" Button
+    t =     6.95s     Check for interrupting elements affecting "ptr.sidebar.item.cameraPTR" Button
+    t =     6.96s     Synthesize event
+    t =     7.25s     Wait for com.translation.offline.mist to idle
+    t =     7.25s Waiting 3.0s for "ptr.camera.sample" Button to exist
+    t =     8.32s     Checking `Expect predicate `existsNoRetry == 1` for object "ptr.camera.sample" Button`
+    t =     8.32s         Checking existence of `"ptr.camera.sample" Button`
+    t =     8.35s Waiting 8.0s for "ptr.camera.sample" Button to exist
+    t =     9.42s     Checking `Expect predicate `existsNoRetry == 1` for object "ptr.camera.sample" Button`
+    t =     9.42s         Checking existence of `"ptr.camera.sample" Button`
+    t =     9.44s Find the Target Application 'com.translation.offline.mist'
+    t =     9.52s Added attachment named 'camera-unavailable'
+    t =     9.52s Tap "ptr.camera.sample" Button
+    t =     9.52s     Wait for com.translation.offline.mist to idle
+    t =     9.52s     Find the "ptr.camera.sample" Button
+    t =     9.52s     Check for interrupting elements affecting "ptr.camera.sample" Button
+    t =     9.53s     Synthesize event
+    t =     9.82s     Wait for com.translation.offline.mist to idle
+    t =    10.19s Waiting 5.0s for "ptr.crop.translate" Button to exist
+    t =    11.25s     Checking `Expect predicate `existsNoRetry == 1` for object "ptr.crop.translate" Button`
+    t =    11.25s         Checking existence of `"ptr.crop.translate" Button`
+    t =    11.29s Find the Target Application 'com.translation.offline.mist'
+    t =    11.35s Added attachment named 'camera-crop'
+    t =    11.36s Tap "ptr.crop.translate" Button
+    t =    11.36s     Wait for com.translation.offline.mist to idle
+    t =    11.36s     Find the "ptr.crop.translate" Button
+    t =    11.37s     Check for interrupting elements affecting "ptr.crop.translate" Button
+    t =    11.37s     Synthesize event
+    t =    11.66s     Wait for com.translation.offline.mist to idle
+    t =    11.66s Waiting 20.0s for StaticText (First Match) to exist
+    t =    12.73s     Checking `Expect predicate `existsNoRetry == 1` for object StaticText (First Match)`
+    t =    12.73s         Checking existence of `StaticText (First Match)`
+    t =    12.77s         Capturing element debug description
+    t =    13.74s     Checking `Expect predicate `existsNoRetry == 1` for object StaticText (First Match)`
+    t =    13.74s         Checking existence of `StaticText (First Match)`
+    t =    13.78s Find the Target Application 'com.translation.offline.mist'
+    t =    13.85s Added attachment named 'camera-result'
+    t =    13.85s Tear Down
+Test Case '-[ReferenceZhangjingruMgbheUITests.PTRAppUITests testPTRCameraSampleOCR]' passed (14.073 seconds).
+Test Case '-[ReferenceZhangjingruMgbheUITests.PTRAppUITests testPTRChatAssistant]' started.
+    t =     0.00s Start Test at 2026-12-10 12:55:23.300
+    t =     0.03s Set Up
+    t =     0.03s     Open com.translation.offline.mist
+    t =     0.03s         Launch com.translation.offline.mist
+    t =     0.03s             Terminate com.translation.offline.mist:28712
+2026-12-10 12:55:23.351 xcodebuild[28657:29054645] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-10 12:55:23.351 xcodebuild[28657:29054645] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-10 12:55:24.436 xcodebuild[28657:29054645] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-10 12:55:24.436 xcodebuild[28657:29054645] [MT] IDELaunchParametersSnapshot: no debugger version
+2026-12-10 12:55:24.448 xcodebuild[28657:29054645] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+    t =     1.35s             Setting up automation session
+    t =     1.70s             Wait for com.translation.offline.mist to idle
+    t =     2.81s Waiting 8.0s for "跳过" Button to exist
+    t =     3.88s     Checking `Expect predicate `existsNoRetry == 1` for object "跳过" Button`
+    t =     3.88s         Checking existence of `"跳过" Button`
+    t =     3.93s Tap "跳过" Button
+    t =     3.93s     Wait for com.translation.offline.mist to idle
+    t =     3.94s     Find the "跳过" Button
+    t =     3.95s     Check for interrupting elements affecting "跳过" Button
+    t =     3.95s     Synthesize event
+    t =     4.25s     Wait for com.translation.offline.mist to idle
+    t =     4.31s Waiting 5.0s for "ptr.home.translate" Button to exist
+    t =     5.38s     Checking `Expect predicate `existsNoRetry == 1` for object "ptr.home.translate" Button`
+    t =     5.38s         Checking existence of `"ptr.home.translate" Button`
+    t =     5.43s Checking existence of `"ptr.menu" Button`
+    t =     5.44s Tap "ptr.menu" Button
+    t =     5.44s     Wait for com.translation.offline.mist to idle
+    t =     5.45s     Find the "ptr.menu" Button
+    t =     5.46s     Check for interrupting elements affecting "ptr.menu" Button
+    t =     5.47s     Synthesize event
+    t =     5.75s     Wait for com.translation.offline.mist to idle
+    t =     5.76s Waiting 4.0s for "ptr.sidebar.item.chatPTR" Button to exist
+    t =     6.83s     Checking `Expect predicate `existsNoRetry == 1` for object "ptr.sidebar.item.chatPTR" Button`
+    t =     6.83s         Checking existence of `"ptr.sidebar.item.chatPTR" Button`
+    t =     6.87s Tap "ptr.sidebar.item.chatPTR" Button
+    t =     6.87s     Wait for com.translation.offline.mist to idle
+    t =     6.87s     Find the "ptr.sidebar.item.chatPTR" Button
+    t =     6.89s     Check for interrupting elements affecting "ptr.sidebar.item.chatPTR" Button
+    t =     6.91s     Synthesize event
+    t =     7.19s     Wait for com.translation.offline.mist to idle
+    t =     7.20s Waiting 5.0s for "有什么可以帮你的？" StaticText to exist
+    t =     8.27s     Checking `Expect predicate `existsNoRetry == 1` for object "有什么可以帮你的？" StaticText`
+    t =     8.27s         Checking existence of `"有什么可以帮你的？" StaticText`
+    t =     8.31s Find the Target Application 'com.translation.offline.mist'
+    t =     8.38s Added attachment named 'chat-empty'
+    t =     8.38s Waiting 4.0s for Button (First Match) to exist
+    t =     9.43s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =     9.43s         Checking existence of `Button (First Match)`
+    t =     9.45s Tap Button (First Match)
+    t =     9.45s     Wait for com.translation.offline.mist to idle
+    t =     9.45s     Find the Button (First Match)
+    t =     9.47s     Check for interrupting elements affecting "“你好，很高兴认识你”用英语怎么说？" Button
+    t =     9.49s     Synthesize event
+    t =     9.78s     Wait for com.translation.offline.mist to idle
+    t =     9.78s Waiting 12.0s for StaticText (First Match) to exist
+    t =    10.83s     Checking `Expect predicate `existsNoRetry == 1` for object StaticText (First Match)`
+    t =    10.83s         Checking existence of `StaticText (First Match)`
+    t =    10.86s Find the Target Application 'com.translation.offline.mist'
+    t =    10.91s Added attachment named 'chat-answer'
+    t =    10.91s Tap "ptr.chat.reset" Button
+    t =    10.91s     Wait for com.translation.offline.mist to idle
+    t =    10.91s     Find the "ptr.chat.reset" Button
+    t =    10.94s     Check for interrupting elements affecting "ptr.chat.reset" Button
+    t =    10.94s     Synthesize event
+    t =    11.23s     Wait for com.translation.offline.mist to idle
+    t =    11.52s Waiting 3.0s for Alert (First Match) to exist
+    t =    12.58s     Checking `Expect predicate `existsNoRetry == 1` for object Alert (First Match)`
+    t =    12.58s         Checking existence of `Alert (First Match)`
+    t =    12.59s Tap "重置" Button
+    t =    12.59s     Wait for com.translation.offline.mist to idle
+    t =    12.60s     Find the "重置" Button
+    t =    12.62s     Check for interrupting elements affecting "重置" Button
+    t =    12.63s     Synthesize event
+    t =    12.92s     Wait for com.translation.offline.mist to idle
+    t =    13.14s Waiting 4.0s for "有什么可以帮你的？" StaticText to exist
+    t =    14.20s     Checking `Expect predicate `existsNoRetry == 1` for object "有什么可以帮你的？" StaticText`
+    t =    14.20s         Checking existence of `"有什么可以帮你的？" StaticText`
+    t =    14.23s Tear Down
+Test Case '-[ReferenceZhangjingruMgbheUITests.PTRAppUITests testPTRChatAssistant]' passed (14.460 seconds).
+Test Case '-[ReferenceZhangjingruMgbheUITests.PTRAppUITests testPTRConversationManualFlow]' started.
+    t =     0.00s Start Test at 2026-12-10 12:55:37.761
+    t =     0.03s Set Up
+    t =     0.03s     Open com.translation.offline.mist
+    t =     0.03s         Launch com.translation.offline.mist
+    t =     0.03s             Terminate com.translation.offline.mist:28758
+2026-12-10 12:55:37.815 xcodebuild[28657:29054645] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-10 12:55:37.815 xcodebuild[28657:29054645] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-10 12:55:38.888 xcodebuild[28657:29054645] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-10 12:55:38.888 xcodebuild[28657:29054645] [MT] IDELaunchParametersSnapshot: no debugger version
+2026-12-10 12:55:38.898 xcodebuild[28657:29054645] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+    t =     1.34s             Setting up automation session
+    t =     1.69s             Wait for com.translation.offline.mist to idle
+    t =     2.81s Waiting 8.0s for "跳过" Button to exist
+    t =     3.86s     Checking `Expect predicate `existsNoRetry == 1` for object "跳过" Button`
+    t =     3.86s         Checking existence of `"跳过" Button`
+    t =     3.91s Tap "跳过" Button
+    t =     3.91s     Wait for com.translation.offline.mist to idle
+    t =     3.92s     Find the "跳过" Button
+    t =     3.92s     Check for interrupting elements affecting "跳过" Button
+    t =     3.93s     Synthesize event
+    t =     4.22s     Wait for com.translation.offline.mist to idle
+    t =     4.28s Waiting 5.0s for "ptr.home.translate" Button to exist
+    t =     5.35s     Checking `Expect predicate `existsNoRetry == 1` for object "ptr.home.translate" Button`
+    t =     5.35s         Checking existence of `"ptr.home.translate" Button`
+    t =     5.39s Checking existence of `"ptr.menu" Button`
+    t =     5.41s Tap "ptr.menu" Button
+    t =     5.41s     Wait for com.translation.offline.mist to idle
+    t =     5.41s     Find the "ptr.menu" Button
+    t =     5.42s     Check for interrupting elements affecting "ptr.menu" Button
+    t =     5.43s     Synthesize event
+    t =     5.72s     Wait for com.translation.offline.mist to idle
+    t =     5.72s Waiting 4.0s for "ptr.sidebar.item.settingsPTR" Button to exist
+    t =     6.78s     Checking `Expect predicate `existsNoRetry == 1` for object "ptr.sidebar.item.settingsPTR" Button`
+    t =     6.78s         Checking existence of `"ptr.sidebar.item.settingsPTR" Button`
+    t =     6.80s Tap "ptr.sidebar.item.settingsPTR" Button
+    t =     6.80s     Wait for com.translation.offline.mist to idle
+    t =     6.80s     Find the "ptr.sidebar.item.settingsPTR" Button
+    t =     6.82s     Check for interrupting elements affecting "ptr.sidebar.item.settingsPTR" Button
+    t =     6.83s     Synthesize event
+    t =     6.84s         Scroll element to visible
+    t =     6.84s         Find the "ptr.sidebar.item.settingsPTR" Button
+    t =     6.86s         Computed hit point {51.166666030883789, 747} after scrolling to visible
+    t =     7.14s     Wait for com.translation.offline.mist to idle
+    t =     7.20s Waiting 4.0s for "ptr.settings.languages" Button to exist
+    t =     8.26s     Checking `Expect predicate `existsNoRetry == 1` for object "ptr.settings.languages" Button`
+    t =     8.26s         Checking existence of `"ptr.settings.languages" Button`
+    t =     8.31s Tap "ptr.settings.languages" Button
+    t =     8.31s     Wait for com.translation.offline.mist to idle
+    t =     8.31s     Find the "ptr.settings.languages" Button
+    t =     8.33s     Check for interrupting elements affecting "ptr.settings.languages" Button
+    t =     8.35s     Synthesize event
+    t =     8.64s     Wait for com.translation.offline.mist to idle
+    t =     9.12s Waiting 4.0s for "ptr.language.en" Button to exist
+    t =    10.18s     Checking `Expect predicate `existsNoRetry == 1` for object "ptr.language.en" Button`
+    t =    10.18s         Checking existence of `"ptr.language.en" Button`
+    t =    10.27s Tap "ptr.language.en" Button
+    t =    10.27s     Wait for com.translation.offline.mist to idle
+    t =    10.28s     Find the "ptr.language.en" Button
+    t =    10.30s     Check for interrupting elements affecting "ptr.language.en" Button
+    t =    10.32s     Synthesize event
+    t =    10.60s     Wait for com.translation.offline.mist to idle
+    t =    10.96s Checking existence of `"ptr.menu" Button`
+    t =    10.99s Tap "ptr.menu" Button
+    t =    10.99s     Wait for com.translation.offline.mist to idle
+    t =    10.99s     Find the "ptr.menu" Button
+    t =    11.02s     Check for interrupting elements affecting "ptr.menu" Button
+    t =    11.03s     Synthesize event
+    t =    11.32s     Wait for com.translation.offline.mist to idle
+    t =    11.32s Waiting 4.0s for "ptr.sidebar.item.conversationPTR" Button to exist
+    t =    12.38s     Checking `Expect predicate `existsNoRetry == 1` for object "ptr.sidebar.item.conversationPTR" Button`
+    t =    12.38s         Checking existence of `"ptr.sidebar.item.conversationPTR" Button`
+    t =    12.44s Tap "ptr.sidebar.item.conversationPTR" Button
+    t =    12.44s     Wait for com.translation.offline.mist to idle
+    t =    12.44s     Find the "ptr.sidebar.item.conversationPTR" Button
+    t =    12.47s     Check for interrupting elements affecting "ptr.sidebar.item.conversationPTR" Button
+    t =    12.50s     Synthesize event
+    t =    12.78s     Wait for com.translation.offline.mist to idle
+    t =    12.78s Waiting 5.0s for "选择对话模式" StaticText to exist
+    t =    13.82s     Checking `Expect predicate `existsNoRetry == 1` for object "选择对话模式" StaticText`
+    t =    13.82s         Checking existence of `"选择对话模式" StaticText`
+    t =    13.86s Find the Target Application 'com.translation.offline.mist'
+    t =    13.93s Added attachment named 'conversation-mode'
+    t =    13.93s Waiting 3.0s for Button (First Match) to exist
+    t =    14.99s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    14.99s         Checking existence of `Button (First Match)`
+    t =    15.02s Tap Button (First Match)
+    t =    15.02s     Wait for com.translation.offline.mist to idle
+    t =    15.03s     Find the Button (First Match)
+    t =    15.05s     Check for interrupting elements affecting "手动模式、通过点按控制每一次说话，适合安静环境。" Button
+    t =    15.06s     Synthesize event
+    t =    15.34s     Wait for com.translation.offline.mist to idle
+    t =    15.35s Waiting 3.0s for TextField (First Match) to exist
+    t =    16.40s     Checking `Expect predicate `existsNoRetry == 1` for object TextField (First Match)`
+    t =    16.40s         Checking existence of `TextField (First Match)`
+    t =    16.43s Tap TextField (First Match)
+    t =    16.43s     Wait for com.translation.offline.mist to idle
+    t =    16.43s     Find the TextField (First Match)
+    t =    16.45s     Check for interrupting elements affecting "手动输入（无障碍备用）" TextField
+    t =    16.46s     Synthesize event
+    t =    16.75s     Wait for com.translation.offline.mist to idle
+    t =    16.89s Type 'Hello' into "手动输入（无障碍备用）" TextField
+    t =    16.89s     Wait for com.translation.offline.mist to idle
+    t =    17.37s     Find the "手动输入（无障碍备用）" TextField
+    t =    17.41s     Check for interrupting elements affecting "手动输入（无障碍备用）" TextField
+    t =    17.43s     Synthesize event
+    t =    17.71s     Wait for com.translation.offline.mist to idle
+    t =    17.71s Tap "ptr.conversation.send" Button
+    t =    17.71s     Wait for com.translation.offline.mist to idle
+    t =    17.72s     Find the "ptr.conversation.send" Button
+    t =    17.78s     Check for interrupting elements affecting "ptr.conversation.send" Button
+    t =    17.80s     Synthesize event
+    t =    18.09s     Wait for com.translation.offline.mist to idle
+    t =    18.09s Waiting 8.0s for "你好" StaticText to exist
+    t =    19.15s     Checking `Expect predicate `existsNoRetry == 1` for object "你好" StaticText`
+    t =    19.15s         Checking existence of `"你好" StaticText`
+    t =    19.19s Find the Target Application 'com.translation.offline.mist'
+    t =    19.25s Added attachment named 'conversation-translated'
+    t =    19.25s Tear Down
+Test Case '-[ReferenceZhangjingruMgbheUITests.PTRAppUITests testPTRConversationManualFlow]' passed (19.485 seconds).
+Test Case '-[ReferenceZhangjingruMgbheUITests.PTRAppUITests testPTRDarkAppearance]' started.
+    t =     0.00s Start Test at 2026-12-10 12:55:57.248
+    t =     0.03s Set Up
+    t =     0.03s     Open com.translation.offline.mist
+    t =     0.03s         Launch com.translation.offline.mist
+    t =     0.03s             Terminate com.translation.offline.mist:28888
+2026-12-10 12:55:57.303 xcodebuild[28657:29054645] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-10 12:55:57.304 xcodebuild[28657:29054645] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-10 12:55:58.362 xcodebuild[28657:29054645] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-10 12:55:58.362 xcodebuild[28657:29054645] [MT] IDELaunchParametersSnapshot: no debugger version
+2026-12-10 12:55:58.370 xcodebuild[28657:29054645] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+    t =     1.32s             Setting up automation session
+    t =     1.67s             Wait for com.translation.offline.mist to idle
+    t =     2.77s Waiting 8.0s for "跳过" Button to exist
+    t =     3.82s     Checking `Expect predicate `existsNoRetry == 1` for object "跳过" Button`
+    t =     3.82s         Checking existence of `"跳过" Button`
+    t =     3.88s Tap "跳过" Button
+    t =     3.88s     Wait for com.translation.offline.mist to idle
+    t =     3.88s     Find the "跳过" Button
+    t =     3.89s     Check for interrupting elements affecting "跳过" Button
+    t =     3.90s     Synthesize event
+    t =     4.19s     Wait for com.translation.offline.mist to idle
+    t =     4.26s Waiting 5.0s for "ptr.home.translate" Button to exist
+    t =     5.31s     Checking `Expect predicate `existsNoRetry == 1` for object "ptr.home.translate" Button`
+    t =     5.31s         Checking existence of `"ptr.home.translate" Button`
+    t =     5.36s Checking existence of `"ptr.menu" Button`
+    t =     5.37s Tap "ptr.menu" Button
+    t =     5.37s     Wait for com.translation.offline.mist to idle
+    t =     5.38s     Find the "ptr.menu" Button
+    t =     5.39s     Check for interrupting elements affecting "ptr.menu" Button
+    t =     5.40s     Synthesize event
+    t =     5.69s     Wait for com.translation.offline.mist to idle
+    t =     5.69s Waiting 4.0s for "ptr.sidebar.item.settingsPTR" Button to exist
+    t =     6.73s     Checking `Expect predicate `existsNoRetry == 1` for object "ptr.sidebar.item.settingsPTR" Button`
+    t =     6.73s         Checking existence of `"ptr.sidebar.item.settingsPTR" Button`
+    t =     6.77s Tap "ptr.sidebar.item.settingsPTR" Button
+    t =     6.77s     Wait for com.translation.offline.mist to idle
+    t =     6.77s     Find the "ptr.sidebar.item.settingsPTR" Button
+    t =     6.80s     Check for interrupting elements affecting "ptr.sidebar.item.settingsPTR" Button
+    t =     6.81s     Synthesize event
+    t =     6.82s         Scroll element to visible
+    t =     6.82s         Find the "ptr.sidebar.item.settingsPTR" Button
+    t =     6.84s         Computed hit point {51.166666030883789, 747} after scrolling to visible
+    t =     7.12s     Wait for com.translation.offline.mist to idle
+    t =     7.12s Waiting 4.0s for "ptr.settings.theme" Button to exist
+    t =     8.16s     Checking `Expect predicate `existsNoRetry == 1` for object "ptr.settings.theme" Button`
+    t =     8.16s         Checking existence of `"ptr.settings.theme" Button`
+    t =     8.21s Tap "ptr.settings.theme" Button
+    t =     8.21s     Wait for com.translation.offline.mist to idle
+    t =     8.21s     Find the "ptr.settings.theme" Button
+    t =     8.24s     Check for interrupting elements affecting "ptr.settings.theme" Button
+    t =     8.26s     Synthesize event
+    t =     8.55s     Wait for com.translation.offline.mist to idle
+    t =     8.93s Waiting 4.0s for "深色" Button to exist
+    t =     9.96s     Checking `Expect predicate `existsNoRetry == 1` for object "深色" Button`
+    t =     9.96s         Checking existence of `"深色" Button`
+    t =     9.99s Tap "深色" Button
+    t =     9.99s     Wait for com.translation.offline.mist to idle
+    t =     9.99s     Find the "深色" Button
+    t =    10.01s     Check for interrupting elements affecting "深色" Button
+    t =    10.02s     Synthesize event
+    t =    10.30s     Wait for com.translation.offline.mist to idle
+    t =    10.31s Find the Target Application 'com.translation.offline.mist'
+    t =    10.35s Added attachment named 'theme-dark'
+    t =    10.35s Tap "ptr.back" Button
+    t =    10.35s     Wait for com.translation.offline.mist to idle
+    t =    10.36s     Find the "ptr.back" Button
+    t =    10.36s     Check for interrupting elements affecting "ptr.back" Button
+    t =    10.37s     Synthesize event
+    t =    10.66s     Wait for com.translation.offline.mist to idle
+    t =    10.99s Find the Target Application 'com.translation.offline.mist'
+    t =    11.07s Added attachment named 'settings-dark'
+    t =    11.08s Tear Down
+Test Case '-[ReferenceZhangjingruMgbheUITests.PTRAppUITests testPTRDarkAppearance]' passed (11.305 seconds).
+Test Case '-[ReferenceZhangjingruMgbheUITests.PTRAppUITests testPTRDeepLinkHistory]' started.
+    t =     0.00s Start Test at 2026-12-10 12:56:08.554
+    t =     0.03s Set Up
+    t =     0.03s     Open com.translation.offline.mist
+    t =     0.03s         Launch com.translation.offline.mist
+    t =     0.03s             Terminate com.translation.offline.mist:28945
+2026-12-10 12:56:08.605 xcodebuild[28657:29054645] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-10 12:56:08.606 xcodebuild[28657:29054645] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-10 12:56:09.662 xcodebuild[28657:29054645] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-10 12:56:09.662 xcodebuild[28657:29054645] [MT] IDELaunchParametersSnapshot: no debugger version
+2026-12-10 12:56:09.671 xcodebuild[28657:29054645] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+    t =     1.31s             Setting up automation session
+    t =     1.66s             Wait for com.translation.offline.mist to idle
+    t =     2.80s Waiting 8.0s for "跳过" Button to exist
+    t =     3.84s     Checking `Expect predicate `existsNoRetry == 1` for object "跳过" Button`
+    t =     3.84s         Checking existence of `"跳过" Button`
+    t =     3.89s Tap "跳过" Button
+    t =     3.89s     Wait for com.translation.offline.mist to idle
+    t =     3.89s     Find the "跳过" Button
+    t =     3.90s     Check for interrupting elements affecting "跳过" Button
+    t =     3.91s     Synthesize event
+    t =     4.20s     Wait for com.translation.offline.mist to idle
+    t =     4.26s Waiting 5.0s for "ptr.home.translate" Button to exist
+    t =     5.31s     Checking `Expect predicate `existsNoRetry == 1` for object "ptr.home.translate" Button`
+    t =     5.31s         Checking existence of `"ptr.home.translate" Button`
+    t =     6.37s Terminate com.translation.offline.mist:29001
+2026-12-10 12:56:14.930 xcodebuild[28657:29054645] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-10 12:56:14.931 xcodebuild[28657:29054645] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+    t =     7.43s Open com.translation.offline.mist
+    t =     7.43s     Launch com.translation.offline.mist
+2026-12-10 12:56:15.991 xcodebuild[28657:29054645] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-10 12:56:15.991 xcodebuild[28657:29054645] [MT] IDELaunchParametersSnapshot: no debugger version
+2026-12-10 12:56:15.997 xcodebuild[28657:29054645] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+    t =     7.65s         Setting up automation session
+    t =     8.00s         Wait for com.translation.offline.mist to idle
+    t =     9.22s Waiting 8.0s for "历史记录" StaticText to exist
+    t =    10.26s     Checking `Expect predicate `existsNoRetry == 1` for object "历史记录" StaticText`
+    t =    10.26s         Checking existence of `"历史记录" StaticText`
+    t =    10.33s Find the Target Application 'com.translation.offline.mist'
+    t =    10.38s Added attachment named 'deeplink-history'
+    t =    10.38s Tear Down
+Test Case '-[ReferenceZhangjingruMgbheUITests.PTRAppUITests testPTRDeepLinkHistory]' passed (10.593 seconds).
+Test Case '-[ReferenceZhangjingruMgbheUITests.PTRAppUITests testPTRMembershipCenter]' started.
+    t =     0.00s Start Test at 2026-12-10 12:56:19.148
+    t =     0.03s Set Up
+    t =     0.03s     Open com.translation.offline.mist
+    t =     0.03s         Launch com.translation.offline.mist
+    t =     0.03s             Terminate com.translation.offline.mist:29027
+2026-12-10 12:56:19.195 xcodebuild[28657:29054645] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-10 12:56:19.195 xcodebuild[28657:29054645] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-10 12:56:20.235 xcodebuild[28657:29054645] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-10 12:56:20.235 xcodebuild[28657:29054645] [MT] IDELaunchParametersSnapshot: no debugger version
+2026-12-10 12:56:20.245 xcodebuild[28657:29054645] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+    t =     1.29s             Setting up automation session
+    t =     1.58s             Wait for com.translation.offline.mist to idle
+    t =     2.72s Waiting 8.0s for "跳过" Button to exist
+    t =     3.78s     Checking `Expect predicate `existsNoRetry == 1` for object "跳过" Button`
+    t =     3.78s         Checking existence of `"跳过" Button`
+    t =     3.83s Tap "跳过" Button
+    t =     3.83s     Wait for com.translation.offline.mist to idle
+    t =     3.83s     Find the "跳过" Button
+    t =     3.84s     Check for interrupting elements affecting "跳过" Button
+    t =     3.85s     Synthesize event
+    t =     4.14s     Wait for com.translation.offline.mist to idle
+    t =     4.19s Waiting 5.0s for "ptr.home.translate" Button to exist
+    t =     5.24s     Checking `Expect predicate `existsNoRetry == 1` for object "ptr.home.translate" Button`
+    t =     5.24s         Checking existence of `"ptr.home.translate" Button`
+    t =     5.28s Checking existence of `"ptr.menu" Button`
+    t =     5.30s Tap "ptr.menu" Button
+    t =     5.30s     Wait for com.translation.offline.mist to idle
+    t =     5.30s     Find the "ptr.menu" Button
+    t =     5.31s     Check for interrupting elements affecting "ptr.menu" Button
+    t =     5.32s     Synthesize event
+    t =     5.61s     Wait for com.translation.offline.mist to idle
+    t =     5.61s Waiting 4.0s for "ptr.sidebar.item.membershipPTR" Button to exist
+    t =     6.65s     Checking `Expect predicate `existsNoRetry == 1` for object "ptr.sidebar.item.membershipPTR" Button`
+    t =     6.65s         Checking existence of `"ptr.sidebar.item.membershipPTR" Button`
+    t =     6.70s Tap "ptr.sidebar.item.membershipPTR" Button
+    t =     6.70s     Wait for com.translation.offline.mist to idle
+    t =     6.70s     Find the "ptr.sidebar.item.membershipPTR" Button
+    t =     6.72s     Check for interrupting elements affecting "ptr.sidebar.item.membershipPTR" Button
+    t =     6.74s     Synthesize event
+    t =     7.02s     Wait for com.translation.offline.mist to idle
+    t =     7.02s Waiting 5.0s for "会员中心" StaticText to exist
+    t =     8.08s     Checking `Expect predicate `existsNoRetry == 1` for object "会员中心" StaticText`
+    t =     8.08s         Checking existence of `"会员中心" StaticText`
+    t =     8.11s Checking existence of `"查看订阅方案" Button`
+    t =     8.12s Find the Target Application 'com.translation.offline.mist'
+    t =     8.19s Added attachment named 'membership'
+    t =     8.19s Tap "查看订阅方案" Button
+    t =     8.19s     Wait for com.translation.offline.mist to idle
+    t =     8.19s     Find the "查看订阅方案" Button
+    t =     8.20s     Check for interrupting elements affecting "查看订阅方案" Button
+    t =     8.21s     Synthesize event
+    t =     8.50s     Wait for com.translation.offline.mist to idle
+    t =     8.92s Waiting 4.0s for "ptr.paywall.close" Button to exist
+    t =     9.98s     Checking `Expect predicate `existsNoRetry == 1` for object "ptr.paywall.close" Button`
+    t =     9.98s         Checking existence of `"ptr.paywall.close" Button`
+    t =    10.01s Find the Target Application 'com.translation.offline.mist'
+    t =    10.11s Added attachment named 'membership-paywall'
+    t =    10.11s Tap "ptr.paywall.close" Button
+    t =    10.11s     Wait for com.translation.offline.mist to idle
+    t =    10.11s     Find the "ptr.paywall.close" Button
+    t =    10.12s     Check for interrupting elements affecting "ptr.paywall.close" Button
+    t =    10.13s     Synthesize event
+    t =    10.42s     Wait for com.translation.offline.mist to idle
+    t =    10.74s Waiting 4.0s for "会员中心" StaticText to exist
+    t =    11.78s     Checking `Expect predicate `existsNoRetry == 1` for object "会员中心" StaticText`
+    t =    11.78s         Checking existence of `"会员中心" StaticText`
+    t =    11.80s Tear Down
+Test Case '-[ReferenceZhangjingruMgbheUITests.PTRAppUITests testPTRMembershipCenter]' passed (12.023 seconds).
+Test Case '-[ReferenceZhangjingruMgbheUITests.PTRAppUITests testPTRNewsFlow]' started.
+    t =     0.00s Start Test at 2026-12-10 12:56:31.172
+    t =     0.03s Set Up
+    t =     0.03s     Open com.translation.offline.mist
+    t =     0.03s         Launch com.translation.offline.mist
+    t =     0.03s             Terminate com.translation.offline.mist:29047
+2026-12-10 12:56:31.222 xcodebuild[28657:29054645] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-10 12:56:31.222 xcodebuild[28657:29054645] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-10 12:56:32.271 xcodebuild[28657:29054645] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-10 12:56:32.271 xcodebuild[28657:29054645] [MT] IDELaunchParametersSnapshot: no debugger version
+2026-12-10 12:56:32.284 xcodebuild[28657:29054645] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+    t =     1.31s             Setting up automation session
+    t =     1.66s             Wait for com.translation.offline.mist to idle
+    t =     2.77s Waiting 8.0s for "跳过" Button to exist
+    t =     3.78s     Checking `Expect predicate `existsNoRetry == 1` for object "跳过" Button`
+    t =     3.78s         Checking existence of `"跳过" Button`
+    t =     3.84s Tap "跳过" Button
+    t =     3.84s     Wait for com.translation.offline.mist to idle
+    t =     3.84s     Find the "跳过" Button
+    t =     3.85s     Check for interrupting elements affecting "跳过" Button
+    t =     3.85s     Synthesize event
+    t =     4.15s     Wait for com.translation.offline.mist to idle
+    t =     4.21s Waiting 5.0s for "ptr.home.translate" Button to exist
+    t =     5.23s     Checking `Expect predicate `existsNoRetry == 1` for object "ptr.home.translate" Button`
+    t =     5.23s         Checking existence of `"ptr.home.translate" Button`
+    t =     5.28s Checking existence of `"ptr.menu" Button`
+    t =     5.29s Tap "ptr.menu" Button
+    t =     5.29s     Wait for com.translation.offline.mist to idle
+    t =     5.29s     Find the "ptr.menu" Button
+    t =     5.31s     Check for interrupting elements affecting "ptr.menu" Button
+    t =     5.32s     Synthesize event
+    t =     5.60s     Wait for com.translation.offline.mist to idle
+    t =     5.61s Waiting 4.0s for "ptr.sidebar.item.newsPTR" Button to exist
+    t =     6.66s     Checking `Expect predicate `existsNoRetry == 1` for object "ptr.sidebar.item.newsPTR" Button`
+    t =     6.66s         Checking existence of `"ptr.sidebar.item.newsPTR" Button`
+    t =     6.71s Tap "ptr.sidebar.item.newsPTR" Button
+    t =     6.71s     Wait for com.translation.offline.mist to idle
+    t =     6.71s     Find the "ptr.sidebar.item.newsPTR" Button
+    t =     6.73s     Check for interrupting elements affecting "ptr.sidebar.item.newsPTR" Button
+    t =     6.75s     Synthesize event
+    t =     7.03s     Wait for com.translation.offline.mist to idle
+    t =     7.04s Waiting 5.0s for "选择频道" Button to exist
+    t =     8.07s     Checking `Expect predicate `existsNoRetry == 1` for object "选择频道" Button`
+    t =     8.07s         Checking existence of `"选择频道" Button`
+    t =     8.09s Find the Target Application 'com.translation.offline.mist'
+    t =     8.16s Added attachment named 'news-empty'
+    t =     8.16s Tap "选择频道" Button
+    t =     8.16s     Wait for com.translation.offline.mist to idle
+    t =     8.16s     Find the "选择频道" Button
+    t =     8.17s     Check for interrupting elements affecting "选择频道" Button
+    t =     8.18s     Synthesize event
+    t =     8.46s     Wait for com.translation.offline.mist to idle
+    t =     8.93s Waiting 4.0s for "ptr.news.channel.business-insider" Button to exist
+    t =     9.99s     Checking `Expect predicate `existsNoRetry == 1` for object "ptr.news.channel.business-insider" Button`
+    t =     9.99s         Checking existence of `"ptr.news.channel.business-insider" Button`
+    t =    10.05s Tap "ptr.news.channel.business-insider" Button
+    t =    10.05s     Wait for com.translation.offline.mist to idle
+    t =    10.05s     Find the "ptr.news.channel.business-insider" Button
+    t =    10.07s     Check for interrupting elements affecting "ptr.news.channel.business-insider" Button
+    t =    10.08s     Synthesize event
+    t =    10.37s     Wait for com.translation.offline.mist to idle
+    t =    10.38s Tap "完成" Button
+    t =    10.38s     Wait for com.translation.offline.mist to idle
+    t =    10.38s     Find the "完成" Button
+    t =    10.41s     Check for interrupting elements affecting "完成" Button
+    t =    10.43s     Synthesize event
+    t =    10.71s     Wait for com.translation.offline.mist to idle
+    t =    11.07s Waiting 6.0s for "ptr.news.article.sample-ai-language" Button to exist
+    t =    12.11s     Checking `Expect predicate `existsNoRetry == 1` for object "ptr.news.article.sample-ai-language" Button`
+    t =    12.11s         Checking existence of `"ptr.news.article.sample-ai-language" Button`
+    t =    12.14s Find the Target Application 'com.translation.offline.mist'
+    t =    12.21s Added attachment named 'news-feed'
+    t =    12.21s Tap "ptr.news.article.sample-ai-language" Button
+    t =    12.21s     Wait for com.translation.offline.mist to idle
+    t =    12.21s     Find the "ptr.news.article.sample-ai-language" Button
+    t =    12.22s     Check for interrupting elements affecting "ptr.news.article.sample-ai-language" Button
+    t =    12.23s     Synthesize event
+    t =    12.51s     Wait for com.translation.offline.mist to idle
+    t =    12.90s Waiting 4.0s for "人工智能正在改变我们学习语言的方式" StaticText to exist
+    t =    13.96s     Checking `Expect predicate `existsNoRetry == 1` for object "人工智能正在改变我们学习语言的方式" StaticText`
+    t =    13.96s         Checking existence of `"人工智能正在改变我们学习语言的方式" StaticText`
+    t =    13.98s Get number of matches for: Elements matching predicate '"ptr.back" IN identifiers'
+    t =    14.00s Get number of matches for: Descendants matching type NavigationBar
+    t =    14.00s Find the Target Application 'com.translation.offline.mist'
+    t =    14.07s Added attachment named 'news-article'
+    t =    14.07s Tap "ptr.back" Button
+    t =    14.07s     Wait for com.translation.offline.mist to idle
+    t =    14.07s     Find the "ptr.back" Button
+    t =    14.08s     Check for interrupting elements affecting "ptr.back" Button
+    t =    14.09s     Synthesize event
+    t =    14.37s     Wait for com.translation.offline.mist to idle
+    t =    14.72s Tear Down
+Test Case '-[ReferenceZhangjingruMgbheUITests.PTRAppUITests testPTRNewsFlow]' passed (14.961 seconds).
+Test Case '-[ReferenceZhangjingruMgbheUITests.PTRAppUITests testPTROnboardingHasThreePagesAndPaywall]' started.
+    t =     0.00s Start Test at 2026-12-10 12:56:46.134
+    t =     0.03s Set Up
+    t =     0.03s     Open com.translation.offline.mist
+    t =     0.03s         Launch com.translation.offline.mist
+    t =     0.03s             Terminate com.translation.offline.mist:29094
+2026-12-10 12:56:46.186 xcodebuild[28657:29054645] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-10 12:56:46.186 xcodebuild[28657:29054645] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-10 12:56:47.238 xcodebuild[28657:29054645] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-10 12:56:47.238 xcodebuild[28657:29054645] [MT] IDELaunchParametersSnapshot: no debugger version
+2026-12-10 12:56:47.250 xcodebuild[28657:29054645] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+    t =     1.32s             Setting up automation session
+    t =     1.70s             Wait for com.translation.offline.mist to idle
+    t =     2.84s Waiting 8.0s for StaticText (First Match) to exist
+    t =     3.87s     Checking `Expect predicate `existsNoRetry == 1` for object StaticText (First Match)`
+    t =     3.87s         Checking existence of `StaticText (First Match)`
+    t =     3.92s Find the Target Application 'com.translation.offline.mist'
+    t =     3.98s Added attachment named 'onboarding-1'
+    t =     3.98s Checking existence of `"继续" Button`
+    t =     3.99s Tap "继续" Button
+    t =     3.99s     Wait for com.translation.offline.mist to idle
+    t =     3.99s     Find the "继续" Button
+    t =     4.00s     Check for interrupting elements affecting "继续" Button
+    t =     4.00s     Synthesize event
+    t =     4.29s     Wait for com.translation.offline.mist to idle
+    t =     4.29s Waiting 4.0s for "你说的，写的，看到的" StaticText to exist
+    t =     5.33s     Checking `Expect predicate `existsNoRetry == 1` for object "你说的，写的，看到的" StaticText`
+    t =     5.33s         Checking existence of `"你说的，写的，看到的" StaticText`
+    t =     5.36s Find the Target Application 'com.translation.offline.mist'
+    t =     5.44s Added attachment named 'onboarding-2'
+    t =     5.44s Tap "继续" Button
+    t =     5.44s     Wait for com.translation.offline.mist to idle
+    t =     5.44s     Find the "继续" Button
+    t =     5.44s     Check for interrupting elements affecting "继续" Button
+    t =     5.45s     Synthesize event
+    t =     5.74s     Wait for com.translation.offline.mist to idle
+    t =     5.75s Waiting 4.0s for "以后再说" Button to exist
+    t =     6.82s     Checking `Expect predicate `existsNoRetry == 1` for object "以后再说" Button`
+    t =     6.82s         Checking existence of `"以后再说" Button`
+    t =     6.84s Checking existence of `"ptr.paywall.purchase" Button`
+    t =     6.85s Find the Target Application 'com.translation.offline.mist'
+    t =     6.91s Added attachment named 'onboarding-3-paywall'
+    t =     6.91s Tap "以后再说" Button
+    t =     6.91s     Wait for com.translation.offline.mist to idle
+    t =     6.91s     Find the "以后再说" Button
+    t =     6.92s     Check for interrupting elements affecting "ptr.onboarding.skip" Button
+    t =     6.93s     Synthesize event
+    t =     7.21s     Wait for com.translation.offline.mist to idle
+    t =     7.27s Waiting 5.0s for "ptr.home.translate" Button to exist
+    t =     8.32s     Checking `Expect predicate `existsNoRetry == 1` for object "ptr.home.translate" Button`
+    t =     8.32s         Checking existence of `"ptr.home.translate" Button`
+    t =     8.36s Find the Target Application 'com.translation.offline.mist'
+    t =     8.43s Added attachment named 'home'
+    t =     8.43s Tear Down
+Test Case '-[ReferenceZhangjingruMgbheUITests.PTRAppUITests testPTROnboardingHasThreePagesAndPaywall]' passed (8.653 seconds).
+Test Case '-[ReferenceZhangjingruMgbheUITests.PTRAppUITests testPTRSettingsThemeAndPaywall]' started.
+    t =     0.00s Start Test at 2026-12-10 12:56:54.788
+    t =     0.03s Set Up
+    t =     0.03s     Open com.translation.offline.mist
+    t =     0.03s         Launch com.translation.offline.mist
+    t =     0.03s             Terminate com.translation.offline.mist:29206
+2026-12-10 12:56:54.837 xcodebuild[28657:29054645] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-10 12:56:54.838 xcodebuild[28657:29054645] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-10 12:56:55.887 xcodebuild[28657:29054645] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-10 12:56:55.887 xcodebuild[28657:29054645] [MT] IDELaunchParametersSnapshot: no debugger version
+2026-12-10 12:56:55.896 xcodebuild[28657:29054645] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+    t =     1.31s             Setting up automation session
+    t =     1.65s             Wait for com.translation.offline.mist to idle
+    t =     2.76s Waiting 8.0s for "跳过" Button to exist
+    t =     3.81s     Checking `Expect predicate `existsNoRetry == 1` for object "跳过" Button`
+    t =     3.81s         Checking existence of `"跳过" Button`
+    t =     3.85s Tap "跳过" Button
+    t =     3.85s     Wait for com.translation.offline.mist to idle
+    t =     3.86s     Find the "跳过" Button
+    t =     3.87s     Check for interrupting elements affecting "跳过" Button
+    t =     3.87s     Synthesize event
+    t =     4.16s     Wait for com.translation.offline.mist to idle
+    t =     4.21s Waiting 5.0s for "ptr.home.translate" Button to exist
+    t =     5.25s     Checking `Expect predicate `existsNoRetry == 1` for object "ptr.home.translate" Button`
+    t =     5.25s         Checking existence of `"ptr.home.translate" Button`
+    t =     5.29s Checking existence of `"ptr.menu" Button`
+    t =     5.30s Tap "ptr.menu" Button
+    t =     5.30s     Wait for com.translation.offline.mist to idle
+    t =     5.30s     Find the "ptr.menu" Button
+    t =     5.31s     Check for interrupting elements affecting "ptr.menu" Button
+    t =     5.32s     Synthesize event
+    t =     5.61s     Wait for com.translation.offline.mist to idle
+    t =     5.62s Waiting 4.0s for "ptr.sidebar.item.settingsPTR" Button to exist
+    t =     6.67s     Checking `Expect predicate `existsNoRetry == 1` for object "ptr.sidebar.item.settingsPTR" Button`
+    t =     6.67s         Checking existence of `"ptr.sidebar.item.settingsPTR" Button`
+    t =     6.72s Tap "ptr.sidebar.item.settingsPTR" Button
+    t =     6.72s     Wait for com.translation.offline.mist to idle
+    t =     6.72s     Find the "ptr.sidebar.item.settingsPTR" Button
+    t =     6.74s     Check for interrupting elements affecting "ptr.sidebar.item.settingsPTR" Button
+    t =     6.76s     Synthesize event
+    t =     6.76s         Scroll element to visible
+    t =     6.76s         Find the "ptr.sidebar.item.settingsPTR" Button
+    t =     6.78s         Computed hit point {51.166666030883789, 747} after scrolling to visible
+    t =     7.06s     Wait for com.translation.offline.mist to idle
+    t =     7.07s Waiting 4.0s for "ptr.settings.theme" Button to exist
+    t =     8.14s     Checking `Expect predicate `existsNoRetry == 1` for object "ptr.settings.theme" Button`
+    t =     8.14s         Checking existence of `"ptr.settings.theme" Button`
+    t =     8.19s Find the Target Application 'com.translation.offline.mist'
+    t =     8.26s Added attachment named 'settings'
+    t =     8.26s Tap "ptr.settings.theme" Button
+    t =     8.26s     Wait for com.translation.offline.mist to idle
+    t =     8.26s     Find the "ptr.settings.theme" Button
+    t =     8.28s     Check for interrupting elements affecting "ptr.settings.theme" Button
+    t =     8.29s     Synthesize event
+    t =     8.58s     Wait for com.translation.offline.mist to idle
+    t =     8.94s Waiting 4.0s for "ptr.theme.tangerine" Button to exist
+    t =    10.00s     Checking `Expect predicate `existsNoRetry == 1` for object "ptr.theme.tangerine" Button`
+    t =    10.00s         Checking existence of `"ptr.theme.tangerine" Button`
+    t =    10.02s Get number of matches for: Elements matching predicate '"ptr.back" IN identifiers'
+    t =    10.04s Get number of matches for: Descendants matching type NavigationBar
+    t =    10.05s Tap "ptr.theme.tangerine" Button
+    t =    10.05s     Wait for com.translation.offline.mist to idle
+    t =    10.05s     Find the "ptr.theme.tangerine" Button
+    t =    10.06s     Check for interrupting elements affecting "ptr.theme.tangerine" Button
+    t =    10.07s     Synthesize event
+    t =    10.36s     Wait for com.translation.offline.mist to idle
+    t =    10.37s Find the Target Application 'com.translation.offline.mist'
+    t =    10.44s Added attachment named 'theme-tangerine'
+    t =    10.44s Tap "ptr.back" Button
+    t =    10.44s     Wait for com.translation.offline.mist to idle
+    t =    10.44s     Find the "ptr.back" Button
+    t =    10.45s     Check for interrupting elements affecting "ptr.back" Button
+    t =    10.45s     Synthesize event
+    t =    10.74s     Wait for com.translation.offline.mist to idle
+    t =    11.08s Waiting 4.0s for "ptr.settings.theme" Button to exist
+    t =    12.11s     Checking `Expect predicate `existsNoRetry == 1` for object "ptr.settings.theme" Button`
+    t =    12.11s         Checking existence of `"ptr.settings.theme" Button`
+    t =    12.17s Checking existence of `"ptr.settings.languages" Button`
+    t =    12.19s Tap "ptr.settings.languages" Button
+    t =    12.19s     Wait for com.translation.offline.mist to idle
+    t =    12.20s     Find the "ptr.settings.languages" Button
+    t =    12.22s     Check for interrupting elements affecting "ptr.settings.languages" Button
+    t =    12.23s     Synthesize event
+    t =    12.52s     Wait for com.translation.offline.mist to idle
+    t =    12.92s Waiting 4.0s for "ptr.language.en" Button to exist
+    t =    13.95s     Checking `Expect predicate `existsNoRetry == 1` for object "ptr.language.en" Button`
+    t =    13.95s         Checking existence of `"ptr.language.en" Button`
+    t =    14.01s Get number of matches for: Elements matching predicate '"ptr.back" IN identifiers'
+    t =    14.03s Get number of matches for: Descendants matching type NavigationBar
+    t =    14.05s Find the Target Application 'com.translation.offline.mist'
+    t =    14.10s Added attachment named 'language-list'
+    t =    14.10s Tap "ptr.back" Button
+    t =    14.10s     Wait for com.translation.offline.mist to idle
+    t =    14.10s     Find the "ptr.back" Button
+    t =    14.13s     Check for interrupting elements affecting "ptr.back" Button
+    t =    14.14s     Synthesize event
+    t =    14.43s     Wait for com.translation.offline.mist to idle
+    t =    14.78s Checking existence of `"ptr.menu" Button`
+    t =    14.82s Tap "ptr.menu" Button
+    t =    14.82s     Wait for com.translation.offline.mist to idle
+    t =    14.82s     Find the "ptr.menu" Button
+    t =    14.85s     Check for interrupting elements affecting "ptr.menu" Button
+    t =    14.86s     Synthesize event
+    t =    15.15s     Wait for com.translation.offline.mist to idle
+    t =    15.15s Waiting 4.0s for "ptr.sidebar.item.homePTR" Button to exist
+    t =    16.21s     Checking `Expect predicate `existsNoRetry == 1` for object "ptr.sidebar.item.homePTR" Button`
+    t =    16.21s         Checking existence of `"ptr.sidebar.item.homePTR" Button`
+    t =    16.26s Tap "ptr.sidebar.item.homePTR" Button
+    t =    16.26s     Wait for com.translation.offline.mist to idle
+    t =    16.26s     Find the "ptr.sidebar.item.homePTR" Button
+    t =    16.30s     Check for interrupting elements affecting "ptr.sidebar.item.homePTR" Button
+    t =    16.32s     Synthesize event
+    t =    16.61s     Wait for com.translation.offline.mist to idle
+    t =    16.61s Tap "ptr.home.membership" Button
+    t =    16.61s     Wait for com.translation.offline.mist to idle
+    t =    16.62s     Find the "ptr.home.membership" Button
+    t =    16.64s     Check for interrupting elements affecting "ptr.home.membership" Button
+    t =    16.66s     Synthesize event
+    t =    16.95s     Wait for com.translation.offline.mist to idle
+    t =    17.31s Waiting 4.0s for "ptr.paywall.close" Button to exist
+    t =    18.34s     Checking `Expect predicate `existsNoRetry == 1` for object "ptr.paywall.close" Button`
+    t =    18.34s         Checking existence of `"ptr.paywall.close" Button`
+    t =    18.38s Checking existence of `"ptr.paywall.purchase" Button`
+    t =    18.41s Find the Target Application 'com.translation.offline.mist'
+    t =    18.50s Added attachment named 'paywall'
+    t =    18.50s Tap "ptr.paywall.close" Button
+    t =    18.50s     Wait for com.translation.offline.mist to idle
+    t =    18.51s     Find the "ptr.paywall.close" Button
+    t =    18.52s     Check for interrupting elements affecting "ptr.paywall.close" Button
+    t =    18.53s     Synthesize event
+    t =    18.82s     Wait for com.translation.offline.mist to idle
+    t =    19.15s Waiting 4.0s for "ptr.home.translate" Button to exist
+    t =    20.22s     Checking `Expect predicate `existsNoRetry == 1` for object "ptr.home.translate" Button`
+    t =    20.22s         Checking existence of `"ptr.home.translate" Button`
+    t =    20.25s Tear Down
+Test Case '-[ReferenceZhangjingruMgbheUITests.PTRAppUITests testPTRSettingsThemeAndPaywall]' passed (20.490 seconds).
+Test Case '-[ReferenceZhangjingruMgbheUITests.PTRAppUITests testPTRTextTranslationAndReadingMode]' started.
+    t =     0.00s Start Test at 2026-12-10 12:57:15.279
+    t =     0.02s Set Up
+    t =     0.03s     Open com.translation.offline.mist
+    t =     0.03s         Launch com.translation.offline.mist
+    t =     0.03s             Terminate com.translation.offline.mist:29248
+2026-12-10 12:57:15.322 xcodebuild[28657:29054645] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-10 12:57:15.322 xcodebuild[28657:29054645] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-10 12:57:16.363 xcodebuild[28657:29054645] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-10 12:57:16.363 xcodebuild[28657:29054645] [MT] IDELaunchParametersSnapshot: no debugger version
+2026-12-10 12:57:16.374 xcodebuild[28657:29054645] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+    t =     1.30s             Setting up automation session
+    t =     1.64s             Wait for com.translation.offline.mist to idle
+    t =     2.75s Waiting 8.0s for "跳过" Button to exist
+    t =     3.82s     Checking `Expect predicate `existsNoRetry == 1` for object "跳过" Button`
+    t =     3.82s         Checking existence of `"跳过" Button`
+    t =     3.86s Tap "跳过" Button
+    t =     3.86s     Wait for com.translation.offline.mist to idle
+    t =     3.86s     Find the "跳过" Button
+    t =     3.86s     Check for interrupting elements affecting "跳过" Button
+    t =     3.87s     Synthesize event
+    t =     4.16s     Wait for com.translation.offline.mist to idle
+    t =     4.23s Waiting 5.0s for "ptr.home.translate" Button to exist
+    t =     5.28s     Checking `Expect predicate `existsNoRetry == 1` for object "ptr.home.translate" Button`
+    t =     5.28s         Checking existence of `"ptr.home.translate" Button`
+    t =     5.33s Tap "ptr.home.entry.文本翻译" Button
+    t =     5.33s     Wait for com.translation.offline.mist to idle
+    t =     5.33s     Find the "ptr.home.entry.文本翻译" Button
+    t =     5.35s     Check for interrupting elements affecting "ptr.home.entry.文本翻译" Button
+    t =     5.36s     Synthesize event
+    t =     5.64s     Wait for com.translation.offline.mist to idle
+    t =     5.64s Waiting 4.0s for "ptr.translation.input" TextView to exist
+    t =     6.69s     Checking `Expect predicate `existsNoRetry == 1` for object "ptr.translation.input" TextView`
+    t =     6.69s         Checking existence of `"ptr.translation.input" TextView`
+    t =     6.75s Tap "你好，很高兴认识你" Button
+    t =     6.75s     Wait for com.translation.offline.mist to idle
+    t =     6.75s     Find the "你好，很高兴认识你" Button
+    t =     6.76s     Check for interrupting elements affecting "你好，很高兴认识你" Button
+    t =     6.78s     Synthesize event
+    t =     7.06s     Wait for com.translation.offline.mist to idle
+    t =     7.06s Checking existence of `"ptr.translate.button" Button`
+    t =     7.07s Find the Target Application 'com.translation.offline.mist'
+    t =     7.13s Added attachment named 'translate-input'
+    t =     7.13s Tap "ptr.translate.button" Button
+    t =     7.13s     Wait for com.translation.offline.mist to idle
+    t =     7.13s     Find the "ptr.translate.button" Button
+    t =     7.14s     Check for interrupting elements affecting "ptr.translate.button" Button
+    t =     7.15s     Synthesize event
+    t =     7.43s     Wait for com.translation.offline.mist to idle
+    t =     7.44s Waiting 8.0s for "ptr.translation.result" StaticText to exist
+    t =     8.47s     Checking `Expect predicate `existsNoRetry == 1` for object "ptr.translation.result" StaticText`
+    t =     8.47s         Checking existence of `"ptr.translation.result" StaticText`
+    t =     8.51s Find the "ptr.translation.result" StaticText
+    t =     8.53s Find the Target Application 'com.translation.offline.mist'
+    t =     8.59s Added attachment named 'translate-result'
+    t =     8.59s Checking existence of `"ptr.menu" Button`
+    t =     8.60s Tap "ptr.menu" Button
+    t =     8.60s     Wait for com.translation.offline.mist to idle
+    t =     8.60s     Find the "ptr.menu" Button
+    t =     8.62s     Check for interrupting elements affecting "ptr.menu" Button
+    t =     8.63s     Synthesize event
+    t =     8.92s     Wait for com.translation.offline.mist to idle
+    t =     8.92s Waiting 4.0s for "ptr.sidebar.item.historyPTR" Button to exist
+    t =     9.97s     Checking `Expect predicate `existsNoRetry == 1` for object "ptr.sidebar.item.historyPTR" Button`
+    t =     9.97s         Checking existence of `"ptr.sidebar.item.historyPTR" Button`
+    t =    10.01s Tap "ptr.sidebar.item.historyPTR" Button
+    t =    10.01s     Wait for com.translation.offline.mist to idle
+    t =    10.01s     Find the "ptr.sidebar.item.historyPTR" Button
+    t =    10.03s     Check for interrupting elements affecting "ptr.sidebar.item.historyPTR" Button
+    t =    10.05s     Synthesize event
+    t =    10.34s     Wait for com.translation.offline.mist to idle
+    t =    10.34s Waiting 4.0s for "你好，很高兴认识你" StaticText to exist
+    t =    11.39s     Checking `Expect predicate `existsNoRetry == 1` for object "你好，很高兴认识你" StaticText`
+    t =    11.39s         Checking existence of `"你好，很高兴认识你" StaticText`
+    t =    11.43s Find the Target Application 'com.translation.offline.mist'
+    t =    11.49s Added attachment named 'history'
+    t =    11.49s Tap "你好，很高兴认识你" StaticText
+    t =    11.49s     Wait for com.translation.offline.mist to idle
+    t =    11.49s     Find the "你好，很高兴认识你" StaticText
+    t =    11.51s     Check for interrupting elements affecting "你好，很高兴认识你" StaticText
+    t =    11.52s     Synthesize event
+    t =    11.80s     Wait for com.translation.offline.mist to idle
+    t =    12.15s Waiting 4.0s for "阅读模式" StaticText to exist
+    t =    13.21s     Checking `Expect predicate `existsNoRetry == 1` for object "阅读模式" StaticText`
+    t =    13.21s         Checking existence of `"阅读模式" StaticText`
+    t =    13.24s Get number of matches for: Elements matching predicate '"ptr.back" IN identifiers'
+    t =    13.26s Get number of matches for: Descendants matching type NavigationBar
+    t =    13.26s Find the Target Application 'com.translation.offline.mist'
+    t =    13.32s Added attachment named 'reading-mode'
+    t =    13.32s Tap "ptr.back" Button
+    t =    13.32s     Wait for com.translation.offline.mist to idle
+    t =    13.32s     Find the "ptr.back" Button
+    t =    13.33s     Check for interrupting elements affecting "ptr.back" Button
+    t =    13.33s     Synthesize event
+    t =    13.62s     Wait for com.translation.offline.mist to idle
+    t =    13.96s Waiting 4.0s for "历史记录" StaticText to exist
+    t =    15.00s     Checking `Expect predicate `existsNoRetry == 1` for object "历史记录" StaticText`
+    t =    15.00s         Checking existence of `"历史记录" StaticText`
+    t =    15.02s Tear Down
+Test Case '-[ReferenceZhangjingruMgbheUITests.PTRAppUITests testPTRTextTranslationAndReadingMode]' passed (15.258 seconds).
+Test Suite 'PTRAppUITests' passed at 2026-12-10 12:57:30.538.
+	 Executed 11 tests, with 0 failures (0 unexpected) in 152.062 (152.073) seconds
+Test Suite 'ReferenceZhangjingruMgbheUITests.xctest' passed at 2026-12-10 12:57:30.540.
+	 Executed 11 tests, with 0 failures (0 unexpected) in 152.062 (152.075) seconds
+Test Suite 'All tests' passed at 2026-12-10 12:57:30.541.
+	 Executed 11 tests, with 0 failures (0 unexpected) in 152.062 (152.076) seconds
+2026-12-10 12:57:30.587 xcodebuild[28657:29054645] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-10 12:57:30.588 xcodebuild[28657:29054645] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-10 12:57:30.603 xcodebuild[28657:29054645] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-10 12:57:30.604 xcodebuild[28657:29054645] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-10 12:57:30.875 xcodebuild[28657:29054645] [MT] IDETestOperationsObserverDebug: 153.169 elapsed -- Testing started completed.
+2026-12-10 12:57:30.876 xcodebuild[28657:29054645] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-10 12:57:30.876 xcodebuild[28657:29054645] [MT] IDETestOperationsObserverDebug: 153.169 sec, +153.169 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/bioc/rea-factory-workflow/projects/ReferenceZhangjingruMgbhe/build/PTRFinal4.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started

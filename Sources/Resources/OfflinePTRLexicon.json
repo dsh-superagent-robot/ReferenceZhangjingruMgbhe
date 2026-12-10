@@ -1,0 +1,3427 @@
+{
+ "version": 1,
+ "phrases": [
+  {
+   "source": "你好",
+   "sourceLanguage": "zh-Hans",
+   "targetLanguage": "en",
+   "target": "Hello"
+  },
+  {
+   "source": "你好，很高兴认识你",
+   "sourceLanguage": "zh-Hans",
+   "targetLanguage": "en",
+   "target": "Hello, nice to meet you"
+  },
+  {
+   "source": "谢谢",
+   "sourceLanguage": "zh-Hans",
+   "targetLanguage": "en",
+   "target": "Thank you"
+  },
+  {
+   "source": "再见",
+   "sourceLanguage": "zh-Hans",
+   "targetLanguage": "en",
+   "target": "Goodbye"
+  },
+  {
+   "source": "早上好",
+   "sourceLanguage": "zh-Hans",
+   "targetLanguage": "en",
+   "target": "Good morning"
+  },
+  {
+   "source": "晚安",
+   "sourceLanguage": "zh-Hans",
+   "targetLanguage": "en",
+   "target": "Good night"
+  },
+  {
+   "source": "今天天气很好",
+   "sourceLanguage": "zh-Hans",
+   "targetLanguage": "en",
+   "target": "The weather is lovely today"
+  },
+  {
+   "source": "请问洗手间在哪里？",
+   "sourceLanguage": "zh-Hans",
+   "targetLanguage": "en",
+   "target": "Excuse me, where is the restroom?"
+  },
+  {
+   "source": "这个多少钱？",
+   "sourceLanguage": "zh-Hans",
+   "targetLanguage": "en",
+   "target": "How much is this?"
+  },
+  {
+   "source": "我想要一杯咖啡",
+   "sourceLanguage": "zh-Hans",
+   "targetLanguage": "en",
+   "target": "I would like a cup of coffee"
+  },
+  {
+   "source": "请给我菜单",
+   "sourceLanguage": "zh-Hans",
+   "targetLanguage": "en",
+   "target": "Please give me the menu"
+  },
+  {
+   "source": "我不明白",
+   "sourceLanguage": "zh-Hans",
+   "targetLanguage": "en",
+   "target": "I don't understand"
+  },
+  {
+   "source": "请说慢一点",
+   "sourceLanguage": "zh-Hans",
+   "targetLanguage": "en",
+   "target": "Please speak more slowly"
+  },
+  {
+   "source": "你能帮我吗？",
+   "sourceLanguage": "zh-Hans",
+   "targetLanguage": "en",
+   "target": "Can you help me?"
+  },
+  {
+   "source": "附近有地铁站吗？",
+   "sourceLanguage": "zh-Hans",
+   "targetLanguage": "en",
+   "target": "Is there a subway station nearby?"
+  },
+  {
+   "source": "我想预订一间房",
+   "sourceLanguage": "zh-Hans",
+   "targetLanguage": "en",
+   "target": "I would like to book a room"
+  },
+  {
+   "source": "现在几点了？",
+   "sourceLanguage": "zh-Hans",
+   "targetLanguage": "en",
+   "target": "What time is it now?"
+  },
+  {
+   "source": "我爱你",
+   "sourceLanguage": "zh-Hans",
+   "targetLanguage": "en",
+   "target": "I love you"
+  },
+  {
+   "source": "祝你生日快乐",
+   "sourceLanguage": "zh-Hans",
+   "targetLanguage": "en",
+   "target": "Happy birthday to you"
+  },
+  {
+   "source": "欢迎光临",
+   "sourceLanguage": "zh-Hans",
+   "targetLanguage": "en",
+   "target": "Welcome"
+  },
+  {
+   "source": "对不起",
+   "sourceLanguage": "zh-Hans",
+   "targetLanguage": "en",
+   "target": "I'm sorry"
+  },
+  {
+   "source": "没关系",
+   "sourceLanguage": "zh-Hans",
+   "targetLanguage": "en",
+   "target": "It's okay"
+  },
+  {
+   "source": "我不知道",
+   "sourceLanguage": "zh-Hans",
+   "targetLanguage": "en",
+   "target": "I don't know"
+  },
+  {
+   "source": "请稍等",
+   "sourceLanguage": "zh-Hans",
+   "targetLanguage": "en",
+   "target": "Please wait a moment"
+  },
+  {
+   "source": "加油",
+   "sourceLanguage": "zh-Hans",
+   "targetLanguage": "en",
+   "target": "You can do it"
+  },
+  {
+   "source": "我会说一点英语",
+   "sourceLanguage": "zh-Hans",
+   "targetLanguage": "en",
+   "target": "I speak a little English"
+  },
+  {
+   "source": "这是一次很棒的旅行",
+   "sourceLanguage": "zh-Hans",
+   "targetLanguage": "en",
+   "target": "This is a wonderful trip"
+  },
+  {
+   "source": "请帮我拍照",
+   "sourceLanguage": "zh-Hans",
+   "targetLanguage": "en",
+   "target": "Please take a photo for me"
+  },
+  {
+   "source": "今天的会议改到下午三点",
+   "sourceLanguage": "zh-Hans",
+   "targetLanguage": "en",
+   "target": "Today's meeting is moved to three in the afternoon"
+  },
+  {
+   "source": "人工智能正在改变世界",
+   "sourceLanguage": "zh-Hans",
+   "targetLanguage": "en",
+   "target": "Artificial intelligence is changing the world"
+  },
+  {
+   "source": "很高兴见到你",
+   "sourceLanguage": "zh-Hans",
+   "targetLanguage": "en",
+   "target": "Nice to meet you"
+  },
+  {
+   "source": "祝你好运",
+   "sourceLanguage": "zh-Hans",
+   "targetLanguage": "en",
+   "target": "Good luck"
+  },
+  {
+   "source": "这是什么？",
+   "sourceLanguage": "zh-Hans",
+   "targetLanguage": "en",
+   "target": "What is this?"
+  },
+  {
+   "source": "我饿了",
+   "sourceLanguage": "zh-Hans",
+   "targetLanguage": "en",
+   "target": "I am hungry"
+  },
+  {
+   "source": "我渴了",
+   "sourceLanguage": "zh-Hans",
+   "targetLanguage": "en",
+   "target": "I am thirsty"
+  },
+  {
+   "source": "请结账",
+   "sourceLanguage": "zh-Hans",
+   "targetLanguage": "en",
+   "target": "The bill, please"
+  },
+  {
+   "source": "太贵了",
+   "sourceLanguage": "zh-Hans",
+   "targetLanguage": "en",
+   "target": "That is too expensive"
+  },
+  {
+   "source": "可以便宜一点吗？",
+   "sourceLanguage": "zh-Hans",
+   "targetLanguage": "en",
+   "target": "Could you make it a little cheaper?"
+  },
+  {
+   "source": "我需要帮助",
+   "sourceLanguage": "zh-Hans",
+   "targetLanguage": "en",
+   "target": "I need help"
+  },
+  {
+   "source": "请叫一辆出租车",
+   "sourceLanguage": "zh-Hans",
+   "targetLanguage": "en",
+   "target": "Please call a taxi"
+  },
+  {
+   "source": "我想去机场",
+   "sourceLanguage": "zh-Hans",
+   "targetLanguage": "en",
+   "target": "I want to go to the airport"
+  },
+  {
+   "source": "你来自哪里？",
+   "sourceLanguage": "zh-Hans",
+   "targetLanguage": "en",
+   "target": "Where are you from?"
+  },
+  {
+   "source": "我会想念你的",
+   "sourceLanguage": "zh-Hans",
+   "targetLanguage": "en",
+   "target": "I will miss you"
+  },
+  {
+   "source": "今天过得怎么样？",
+   "sourceLanguage": "zh-Hans",
+   "targetLanguage": "en",
+   "target": "How was your day?"
+  },
+  {
+   "source": "我们可以一起吃饭吗？",
+   "sourceLanguage": "zh-Hans",
+   "targetLanguage": "en",
+   "target": "Shall we have dinner together?"
+  },
+  {
+   "source": "这个问题很重要",
+   "sourceLanguage": "zh-Hans",
+   "targetLanguage": "en",
+   "target": "This question is very important"
+  },
+  {
+   "source": "请写下你的名字",
+   "sourceLanguage": "zh-Hans",
+   "targetLanguage": "en",
+   "target": "Please write down your name"
+  },
+  {
+   "source": "这座城市的夜景很美",
+   "sourceLanguage": "zh-Hans",
+   "targetLanguage": "en",
+   "target": "The night view of this city is beautiful"
+  },
+  {
+   "source": "我正在学习中文",
+   "sourceLanguage": "zh-Hans",
+   "targetLanguage": "en",
+   "target": "I am learning Chinese"
+  },
+  {
+   "source": "Hello",
+   "sourceLanguage": "en",
+   "targetLanguage": "es",
+   "target": "Hola"
+  },
+  {
+   "source": "Thank you",
+   "sourceLanguage": "en",
+   "targetLanguage": "es",
+   "target": "Gracias"
+  },
+  {
+   "source": "Goodbye",
+   "sourceLanguage": "en",
+   "targetLanguage": "es",
+   "target": "Adiós"
+  },
+  {
+   "source": "Good morning",
+   "sourceLanguage": "en",
+   "targetLanguage": "es",
+   "target": "Buenos días"
+  },
+  {
+   "source": "Good night",
+   "sourceLanguage": "en",
+   "targetLanguage": "es",
+   "target": "Buenas noches"
+  },
+  {
+   "source": "How are you?",
+   "sourceLanguage": "en",
+   "targetLanguage": "es",
+   "target": "¿Cómo estás?"
+  },
+  {
+   "source": "I love you",
+   "sourceLanguage": "en",
+   "targetLanguage": "es",
+   "target": "Te quiero"
+  },
+  {
+   "source": "Yes",
+   "sourceLanguage": "en",
+   "targetLanguage": "es",
+   "target": "Sí"
+  },
+  {
+   "source": "No",
+   "sourceLanguage": "en",
+   "targetLanguage": "es",
+   "target": "No"
+  },
+  {
+   "source": "Please",
+   "sourceLanguage": "en",
+   "targetLanguage": "es",
+   "target": "Por favor"
+  },
+  {
+   "source": "Excuse me",
+   "sourceLanguage": "en",
+   "targetLanguage": "es",
+   "target": "Disculpe"
+  },
+  {
+   "source": "Where is the restroom?",
+   "sourceLanguage": "en",
+   "targetLanguage": "es",
+   "target": "¿Dónde está el baño?"
+  },
+  {
+   "source": "How much is this?",
+   "sourceLanguage": "en",
+   "targetLanguage": "es",
+   "target": "¿Cuánto cuesta esto?"
+  },
+  {
+   "source": "I would like a coffee",
+   "sourceLanguage": "en",
+   "targetLanguage": "es",
+   "target": "Quisiera un café"
+  },
+  {
+   "source": "I don't understand",
+   "sourceLanguage": "en",
+   "targetLanguage": "es",
+   "target": "No entiendo"
+  },
+  {
+   "source": "Can you help me?",
+   "sourceLanguage": "en",
+   "targetLanguage": "es",
+   "target": "¿Puedes ayudarme?"
+  },
+  {
+   "source": "Welcome",
+   "sourceLanguage": "en",
+   "targetLanguage": "es",
+   "target": "Bienvenido"
+  },
+  {
+   "source": "I'm sorry",
+   "sourceLanguage": "en",
+   "targetLanguage": "es",
+   "target": "Lo siento"
+  },
+  {
+   "source": "It's okay",
+   "sourceLanguage": "en",
+   "targetLanguage": "es",
+   "target": "Está bien"
+  },
+  {
+   "source": "See you later",
+   "sourceLanguage": "en",
+   "targetLanguage": "es",
+   "target": "Hasta luego"
+  },
+  {
+   "source": "Nice to meet you",
+   "sourceLanguage": "en",
+   "targetLanguage": "es",
+   "target": "Encantado de conocerte"
+  },
+  {
+   "source": "Good luck",
+   "sourceLanguage": "en",
+   "targetLanguage": "es",
+   "target": "Buena suerte"
+  },
+  {
+   "source": "What time is it now?",
+   "sourceLanguage": "en",
+   "targetLanguage": "es",
+   "target": "¿Qué hora es?"
+  },
+  {
+   "source": "This is delicious",
+   "sourceLanguage": "en",
+   "targetLanguage": "es",
+   "target": "Esto está delicioso"
+  },
+  {
+   "source": "I need a doctor",
+   "sourceLanguage": "en",
+   "targetLanguage": "es",
+   "target": "Necesito un médico"
+  },
+  {
+   "source": "Hello",
+   "sourceLanguage": "en",
+   "targetLanguage": "fr",
+   "target": "Bonjour"
+  },
+  {
+   "source": "Thank you",
+   "sourceLanguage": "en",
+   "targetLanguage": "fr",
+   "target": "Merci"
+  },
+  {
+   "source": "Goodbye",
+   "sourceLanguage": "en",
+   "targetLanguage": "fr",
+   "target": "Au revoir"
+  },
+  {
+   "source": "Good morning",
+   "sourceLanguage": "en",
+   "targetLanguage": "fr",
+   "target": "Bonjour"
+  },
+  {
+   "source": "Good night",
+   "sourceLanguage": "en",
+   "targetLanguage": "fr",
+   "target": "Bonne nuit"
+  },
+  {
+   "source": "How are you?",
+   "sourceLanguage": "en",
+   "targetLanguage": "fr",
+   "target": "Comment allez-vous ?"
+  },
+  {
+   "source": "I love you",
+   "sourceLanguage": "en",
+   "targetLanguage": "fr",
+   "target": "Je t'aime"
+  },
+  {
+   "source": "Yes",
+   "sourceLanguage": "en",
+   "targetLanguage": "fr",
+   "target": "Oui"
+  },
+  {
+   "source": "No",
+   "sourceLanguage": "en",
+   "targetLanguage": "fr",
+   "target": "Non"
+  },
+  {
+   "source": "Please",
+   "sourceLanguage": "en",
+   "targetLanguage": "fr",
+   "target": "S'il vous plaît"
+  },
+  {
+   "source": "Excuse me",
+   "sourceLanguage": "en",
+   "targetLanguage": "fr",
+   "target": "Excusez-moi"
+  },
+  {
+   "source": "Where is the restroom?",
+   "sourceLanguage": "en",
+   "targetLanguage": "fr",
+   "target": "Où sont les toilettes ?"
+  },
+  {
+   "source": "How much is this?",
+   "sourceLanguage": "en",
+   "targetLanguage": "fr",
+   "target": "Combien ça coûte ?"
+  },
+  {
+   "source": "I would like a coffee",
+   "sourceLanguage": "en",
+   "targetLanguage": "fr",
+   "target": "Je voudrais un café"
+  },
+  {
+   "source": "I don't understand",
+   "sourceLanguage": "en",
+   "targetLanguage": "fr",
+   "target": "Je ne comprends pas"
+  },
+  {
+   "source": "Can you help me?",
+   "sourceLanguage": "en",
+   "targetLanguage": "fr",
+   "target": "Pouvez-vous m'aider ?"
+  },
+  {
+   "source": "Welcome",
+   "sourceLanguage": "en",
+   "targetLanguage": "fr",
+   "target": "Bienvenue"
+  },
+  {
+   "source": "I'm sorry",
+   "sourceLanguage": "en",
+   "targetLanguage": "fr",
+   "target": "Je suis désolé"
+  },
+  {
+   "source": "It's okay",
+   "sourceLanguage": "en",
+   "targetLanguage": "fr",
+   "target": "Ce n'est pas grave"
+  },
+  {
+   "source": "See you later",
+   "sourceLanguage": "en",
+   "targetLanguage": "fr",
+   "target": "À plus tard"
+  },
+  {
+   "source": "Nice to meet you",
+   "sourceLanguage": "en",
+   "targetLanguage": "fr",
+   "target": "Enchanté"
+  },
+  {
+   "source": "Good luck",
+   "sourceLanguage": "en",
+   "targetLanguage": "fr",
+   "target": "Bonne chance"
+  },
+  {
+   "source": "What time is it now?",
+   "sourceLanguage": "en",
+   "targetLanguage": "fr",
+   "target": "Quelle heure est-il ?"
+  },
+  {
+   "source": "This is delicious",
+   "sourceLanguage": "en",
+   "targetLanguage": "fr",
+   "target": "C'est délicieux"
+  },
+  {
+   "source": "I need a doctor",
+   "sourceLanguage": "en",
+   "targetLanguage": "fr",
+   "target": "J'ai besoin d'un médecin"
+  },
+  {
+   "source": "Hello",
+   "sourceLanguage": "en",
+   "targetLanguage": "de",
+   "target": "Hallo"
+  },
+  {
+   "source": "Thank you",
+   "sourceLanguage": "en",
+   "targetLanguage": "de",
+   "target": "Danke"
+  },
+  {
+   "source": "Goodbye",
+   "sourceLanguage": "en",
+   "targetLanguage": "de",
+   "target": "Auf Wiedersehen"
+  },
+  {
+   "source": "Good morning",
+   "sourceLanguage": "en",
+   "targetLanguage": "de",
+   "target": "Guten Morgen"
+  },
+  {
+   "source": "Good night",
+   "sourceLanguage": "en",
+   "targetLanguage": "de",
+   "target": "Gute Nacht"
+  },
+  {
+   "source": "How are you?",
+   "sourceLanguage": "en",
+   "targetLanguage": "de",
+   "target": "Wie geht es dir?"
+  },
+  {
+   "source": "I love you",
+   "sourceLanguage": "en",
+   "targetLanguage": "de",
+   "target": "Ich liebe dich"
+  },
+  {
+   "source": "Yes",
+   "sourceLanguage": "en",
+   "targetLanguage": "de",
+   "target": "Ja"
+  },
+  {
+   "source": "No",
+   "sourceLanguage": "en",
+   "targetLanguage": "de",
+   "target": "Nein"
+  },
+  {
+   "source": "Please",
+   "sourceLanguage": "en",
+   "targetLanguage": "de",
+   "target": "Bitte"
+  },
+  {
+   "source": "Excuse me",
+   "sourceLanguage": "en",
+   "targetLanguage": "de",
+   "target": "Entschuldigung"
+  },
+  {
+   "source": "Where is the restroom?",
+   "sourceLanguage": "en",
+   "targetLanguage": "de",
+   "target": "Wo ist die Toilette?"
+  },
+  {
+   "source": "How much is this?",
+   "sourceLanguage": "en",
+   "targetLanguage": "de",
+   "target": "Wie viel kostet das?"
+  },
+  {
+   "source": "I would like a coffee",
+   "sourceLanguage": "en",
+   "targetLanguage": "de",
+   "target": "Ich hätte gern einen Kaffee"
+  },
+  {
+   "source": "I don't understand",
+   "sourceLanguage": "en",
+   "targetLanguage": "de",
+   "target": "Ich verstehe nicht"
+  },
+  {
+   "source": "Can you help me?",
+   "sourceLanguage": "en",
+   "targetLanguage": "de",
+   "target": "Kannst du mir helfen?"
+  },
+  {
+   "source": "Welcome",
+   "sourceLanguage": "en",
+   "targetLanguage": "de",
+   "target": "Willkommen"
+  },
+  {
+   "source": "I'm sorry",
+   "sourceLanguage": "en",
+   "targetLanguage": "de",
+   "target": "Es tut mir leid"
+  },
+  {
+   "source": "It's okay",
+   "sourceLanguage": "en",
+   "targetLanguage": "de",
+   "target": "Es ist in Ordnung"
+  },
+  {
+   "source": "See you later",
+   "sourceLanguage": "en",
+   "targetLanguage": "de",
+   "target": "Bis später"
+  },
+  {
+   "source": "Nice to meet you",
+   "sourceLanguage": "en",
+   "targetLanguage": "de",
+   "target": "Schön, dich kennenzulernen"
+  },
+  {
+   "source": "Good luck",
+   "sourceLanguage": "en",
+   "targetLanguage": "de",
+   "target": "Viel Glück"
+  },
+  {
+   "source": "What time is it now?",
+   "sourceLanguage": "en",
+   "targetLanguage": "de",
+   "target": "Wie spät ist es?"
+  },
+  {
+   "source": "This is delicious",
+   "sourceLanguage": "en",
+   "targetLanguage": "de",
+   "target": "Das ist lecker"
+  },
+  {
+   "source": "I need a doctor",
+   "sourceLanguage": "en",
+   "targetLanguage": "de",
+   "target": "Ich brauche einen Arzt"
+  },
+  {
+   "source": "Hello",
+   "sourceLanguage": "en",
+   "targetLanguage": "ja",
+   "target": "こんにちは"
+  },
+  {
+   "source": "Thank you",
+   "sourceLanguage": "en",
+   "targetLanguage": "ja",
+   "target": "ありがとう"
+  },
+  {
+   "source": "Goodbye",
+   "sourceLanguage": "en",
+   "targetLanguage": "ja",
+   "target": "さようなら"
+  },
+  {
+   "source": "Good morning",
+   "sourceLanguage": "en",
+   "targetLanguage": "ja",
+   "target": "おはようございます"
+  },
+  {
+   "source": "Good night",
+   "sourceLanguage": "en",
+   "targetLanguage": "ja",
+   "target": "おやすみなさい"
+  },
+  {
+   "source": "How are you?",
+   "sourceLanguage": "en",
+   "targetLanguage": "ja",
+   "target": "お元気ですか？"
+  },
+  {
+   "source": "I love you",
+   "sourceLanguage": "en",
+   "targetLanguage": "ja",
+   "target": "愛しています"
+  },
+  {
+   "source": "Yes",
+   "sourceLanguage": "en",
+   "targetLanguage": "ja",
+   "target": "はい"
+  },
+  {
+   "source": "No",
+   "sourceLanguage": "en",
+   "targetLanguage": "ja",
+   "target": "いいえ"
+  },
+  {
+   "source": "Please",
+   "sourceLanguage": "en",
+   "targetLanguage": "ja",
+   "target": "お願いします"
+  },
+  {
+   "source": "Excuse me",
+   "sourceLanguage": "en",
+   "targetLanguage": "ja",
+   "target": "すみません"
+  },
+  {
+   "source": "Where is the restroom?",
+   "sourceLanguage": "en",
+   "targetLanguage": "ja",
+   "target": "トイレはどこですか？"
+  },
+  {
+   "source": "How much is this?",
+   "sourceLanguage": "en",
+   "targetLanguage": "ja",
+   "target": "これはいくらですか？"
+  },
+  {
+   "source": "I would like a coffee",
+   "sourceLanguage": "en",
+   "targetLanguage": "ja",
+   "target": "コーヒーをください"
+  },
+  {
+   "source": "I don't understand",
+   "sourceLanguage": "en",
+   "targetLanguage": "ja",
+   "target": "わかりません"
+  },
+  {
+   "source": "Can you help me?",
+   "sourceLanguage": "en",
+   "targetLanguage": "ja",
+   "target": "手伝ってもらえますか？"
+  },
+  {
+   "source": "Welcome",
+   "sourceLanguage": "en",
+   "targetLanguage": "ja",
+   "target": "ようこそ"
+  },
+  {
+   "source": "I'm sorry",
+   "sourceLanguage": "en",
+   "targetLanguage": "ja",
+   "target": "ごめんなさい"
+  },
+  {
+   "source": "It's okay",
+   "sourceLanguage": "en",
+   "targetLanguage": "ja",
+   "target": "大丈夫です"
+  },
+  {
+   "source": "See you later",
+   "sourceLanguage": "en",
+   "targetLanguage": "ja",
+   "target": "またね"
+  },
+  {
+   "source": "Nice to meet you",
+   "sourceLanguage": "en",
+   "targetLanguage": "ja",
+   "target": "はじめまして"
+  },
+  {
+   "source": "Good luck",
+   "sourceLanguage": "en",
+   "targetLanguage": "ja",
+   "target": "頑張って"
+  },
+  {
+   "source": "What time is it now?",
+   "sourceLanguage": "en",
+   "targetLanguage": "ja",
+   "target": "今何時ですか？"
+  },
+  {
+   "source": "This is delicious",
+   "sourceLanguage": "en",
+   "targetLanguage": "ja",
+   "target": "おいしいです"
+  },
+  {
+   "source": "I need a doctor",
+   "sourceLanguage": "en",
+   "targetLanguage": "ja",
+   "target": "医者が必要です"
+  },
+  {
+   "source": "Hello",
+   "sourceLanguage": "en",
+   "targetLanguage": "ko",
+   "target": "안녕하세요"
+  },
+  {
+   "source": "Thank you",
+   "sourceLanguage": "en",
+   "targetLanguage": "ko",
+   "target": "감사합니다"
+  },
+  {
+   "source": "Goodbye",
+   "sourceLanguage": "en",
+   "targetLanguage": "ko",
+   "target": "안녕히 가세요"
+  },
+  {
+   "source": "Good morning",
+   "sourceLanguage": "en",
+   "targetLanguage": "ko",
+   "target": "좋은 아침입니다"
+  },
+  {
+   "source": "Good night",
+   "sourceLanguage": "en",
+   "targetLanguage": "ko",
+   "target": "안녕히 주무세요"
+  },
+  {
+   "source": "How are you?",
+   "sourceLanguage": "en",
+   "targetLanguage": "ko",
+   "target": "어떻게 지내세요?"
+  },
+  {
+   "source": "I love you",
+   "sourceLanguage": "en",
+   "targetLanguage": "ko",
+   "target": "사랑해요"
+  },
+  {
+   "source": "Yes",
+   "sourceLanguage": "en",
+   "targetLanguage": "ko",
+   "target": "네"
+  },
+  {
+   "source": "No",
+   "sourceLanguage": "en",
+   "targetLanguage": "ko",
+   "target": "아니요"
+  },
+  {
+   "source": "Please",
+   "sourceLanguage": "en",
+   "targetLanguage": "ko",
+   "target": "부탁합니다"
+  },
+  {
+   "source": "Excuse me",
+   "sourceLanguage": "en",
+   "targetLanguage": "ko",
+   "target": "실례합니다"
+  },
+  {
+   "source": "Where is the restroom?",
+   "sourceLanguage": "en",
+   "targetLanguage": "ko",
+   "target": "화장실이 어디예요?"
+  },
+  {
+   "source": "How much is this?",
+   "sourceLanguage": "en",
+   "targetLanguage": "ko",
+   "target": "이거 얼마예요?"
+  },
+  {
+   "source": "I would like a coffee",
+   "sourceLanguage": "en",
+   "targetLanguage": "ko",
+   "target": "커피 한 잔 주세요"
+  },
+  {
+   "source": "I don't understand",
+   "sourceLanguage": "en",
+   "targetLanguage": "ko",
+   "target": "이해하지 못해요"
+  },
+  {
+   "source": "Can you help me?",
+   "sourceLanguage": "en",
+   "targetLanguage": "ko",
+   "target": "도와주실 수 있나요?"
+  },
+  {
+   "source": "Welcome",
+   "sourceLanguage": "en",
+   "targetLanguage": "ko",
+   "target": "환영합니다"
+  },
+  {
+   "source": "I'm sorry",
+   "sourceLanguage": "en",
+   "targetLanguage": "ko",
+   "target": "미안합니다"
+  },
+  {
+   "source": "It's okay",
+   "sourceLanguage": "en",
+   "targetLanguage": "ko",
+   "target": "괜찮아요"
+  },
+  {
+   "source": "See you later",
+   "sourceLanguage": "en",
+   "targetLanguage": "ko",
+   "target": "나중에 봐요"
+  },
+  {
+   "source": "Nice to meet you",
+   "sourceLanguage": "en",
+   "targetLanguage": "ko",
+   "target": "만나서 반갑습니다"
+  },
+  {
+   "source": "Good luck",
+   "sourceLanguage": "en",
+   "targetLanguage": "ko",
+   "target": "행운을 빌어요"
+  },
+  {
+   "source": "What time is it now?",
+   "sourceLanguage": "en",
+   "targetLanguage": "ko",
+   "target": "지금 몇 시예요?"
+  },
+  {
+   "source": "This is delicious",
+   "sourceLanguage": "en",
+   "targetLanguage": "ko",
+   "target": "맛있어요"
+  },
+  {
+   "source": "I need a doctor",
+   "sourceLanguage": "en",
+   "targetLanguage": "ko",
+   "target": "의사가 필요해요"
+  },
+  {
+   "source": "Hello",
+   "sourceLanguage": "en",
+   "targetLanguage": "ru",
+   "target": "Здравствуйте"
+  },
+  {
+   "source": "Thank you",
+   "sourceLanguage": "en",
+   "targetLanguage": "ru",
+   "target": "Спасибо"
+  },
+  {
+   "source": "Goodbye",
+   "sourceLanguage": "en",
+   "targetLanguage": "ru",
+   "target": "До свидания"
+  },
+  {
+   "source": "Good morning",
+   "sourceLanguage": "en",
+   "targetLanguage": "ru",
+   "target": "Доброе утро"
+  },
+  {
+   "source": "Good night",
+   "sourceLanguage": "en",
+   "targetLanguage": "ru",
+   "target": "Доброй ночи"
+  },
+  {
+   "source": "How are you?",
+   "sourceLanguage": "en",
+   "targetLanguage": "ru",
+   "target": "Как дела?"
+  },
+  {
+   "source": "I love you",
+   "sourceLanguage": "en",
+   "targetLanguage": "ru",
+   "target": "Я тебя люблю"
+  },
+  {
+   "source": "Yes",
+   "sourceLanguage": "en",
+   "targetLanguage": "ru",
+   "target": "Да"
+  },
+  {
+   "source": "No",
+   "sourceLanguage": "en",
+   "targetLanguage": "ru",
+   "target": "Нет"
+  },
+  {
+   "source": "Please",
+   "sourceLanguage": "en",
+   "targetLanguage": "ru",
+   "target": "Пожалуйста"
+  },
+  {
+   "source": "Excuse me",
+   "sourceLanguage": "en",
+   "targetLanguage": "ru",
+   "target": "Извините"
+  },
+  {
+   "source": "Where is the restroom?",
+   "sourceLanguage": "en",
+   "targetLanguage": "ru",
+   "target": "Где туалет?"
+  },
+  {
+   "source": "How much is this?",
+   "sourceLanguage": "en",
+   "targetLanguage": "ru",
+   "target": "Сколько это стоит?"
+  },
+  {
+   "source": "I would like a coffee",
+   "sourceLanguage": "en",
+   "targetLanguage": "ru",
+   "target": "Я хотел бы кофе"
+  },
+  {
+   "source": "I don't understand",
+   "sourceLanguage": "en",
+   "targetLanguage": "ru",
+   "target": "Я не понимаю"
+  },
+  {
+   "source": "Can you help me?",
+   "sourceLanguage": "en",
+   "targetLanguage": "ru",
+   "target": "Вы можете мне помочь?"
+  },
+  {
+   "source": "Welcome",
+   "sourceLanguage": "en",
+   "targetLanguage": "ru",
+   "target": "Добро пожаловать"
+  },
+  {
+   "source": "I'm sorry",
+   "sourceLanguage": "en",
+   "targetLanguage": "ru",
+   "target": "Извините"
+  },
+  {
+   "source": "It's okay",
+   "sourceLanguage": "en",
+   "targetLanguage": "ru",
+   "target": "Всё в порядке"
+  },
+  {
+   "source": "See you later",
+   "sourceLanguage": "en",
+   "targetLanguage": "ru",
+   "target": "До встречи"
+  },
+  {
+   "source": "Nice to meet you",
+   "sourceLanguage": "en",
+   "targetLanguage": "ru",
+   "target": "Приятно познакомиться"
+  },
+  {
+   "source": "Good luck",
+   "sourceLanguage": "en",
+   "targetLanguage": "ru",
+   "target": "Удачи"
+  },
+  {
+   "source": "What time is it now?",
+   "sourceLanguage": "en",
+   "targetLanguage": "ru",
+   "target": "Который час?"
+  },
+  {
+   "source": "This is delicious",
+   "sourceLanguage": "en",
+   "targetLanguage": "ru",
+   "target": "Это очень вкусно"
+  },
+  {
+   "source": "I need a doctor",
+   "sourceLanguage": "en",
+   "targetLanguage": "ru",
+   "target": "Мне нужен врач"
+  },
+  {
+   "source": "Hello",
+   "sourceLanguage": "en",
+   "targetLanguage": "it",
+   "target": "Ciao"
+  },
+  {
+   "source": "Thank you",
+   "sourceLanguage": "en",
+   "targetLanguage": "it",
+   "target": "Grazie"
+  },
+  {
+   "source": "Goodbye",
+   "sourceLanguage": "en",
+   "targetLanguage": "it",
+   "target": "Arrivederci"
+  },
+  {
+   "source": "Good morning",
+   "sourceLanguage": "en",
+   "targetLanguage": "it",
+   "target": "Buongiorno"
+  },
+  {
+   "source": "Good night",
+   "sourceLanguage": "en",
+   "targetLanguage": "it",
+   "target": "Buonanotte"
+  },
+  {
+   "source": "How are you?",
+   "sourceLanguage": "en",
+   "targetLanguage": "it",
+   "target": "Come stai?"
+  },
+  {
+   "source": "I love you",
+   "sourceLanguage": "en",
+   "targetLanguage": "it",
+   "target": "Ti amo"
+  },
+  {
+   "source": "Yes",
+   "sourceLanguage": "en",
+   "targetLanguage": "it",
+   "target": "Sì"
+  },
+  {
+   "source": "No",
+   "sourceLanguage": "en",
+   "targetLanguage": "it",
+   "target": "No"
+  },
+  {
+   "source": "Please",
+   "sourceLanguage": "en",
+   "targetLanguage": "it",
+   "target": "Per favore"
+  },
+  {
+   "source": "Excuse me",
+   "sourceLanguage": "en",
+   "targetLanguage": "it",
+   "target": "Mi scusi"
+  },
+  {
+   "source": "Where is the restroom?",
+   "sourceLanguage": "en",
+   "targetLanguage": "it",
+   "target": "Dov'è il bagno?"
+  },
+  {
+   "source": "How much is this?",
+   "sourceLanguage": "en",
+   "targetLanguage": "it",
+   "target": "Quanto costa questo?"
+  },
+  {
+   "source": "I would like a coffee",
+   "sourceLanguage": "en",
+   "targetLanguage": "it",
+   "target": "Vorrei un caffè"
+  },
+  {
+   "source": "I don't understand",
+   "sourceLanguage": "en",
+   "targetLanguage": "it",
+   "target": "Non capisco"
+  },
+  {
+   "source": "Can you help me?",
+   "sourceLanguage": "en",
+   "targetLanguage": "it",
+   "target": "Puoi aiutarmi?"
+  },
+  {
+   "source": "Welcome",
+   "sourceLanguage": "en",
+   "targetLanguage": "it",
+   "target": "Benvenuto"
+  },
+  {
+   "source": "I'm sorry",
+   "sourceLanguage": "en",
+   "targetLanguage": "it",
+   "target": "Mi dispiace"
+  },
+  {
+   "source": "It's okay",
+   "sourceLanguage": "en",
+   "targetLanguage": "it",
+   "target": "Va bene"
+  },
+  {
+   "source": "See you later",
+   "sourceLanguage": "en",
+   "targetLanguage": "it",
+   "target": "A dopo"
+  },
+  {
+   "source": "Nice to meet you",
+   "sourceLanguage": "en",
+   "targetLanguage": "it",
+   "target": "Piacere di conoscerti"
+  },
+  {
+   "source": "Good luck",
+   "sourceLanguage": "en",
+   "targetLanguage": "it",
+   "target": "Buona fortuna"
+  },
+  {
+   "source": "What time is it now?",
+   "sourceLanguage": "en",
+   "targetLanguage": "it",
+   "target": "Che ore sono?"
+  },
+  {
+   "source": "This is delicious",
+   "sourceLanguage": "en",
+   "targetLanguage": "it",
+   "target": "È delizioso"
+  },
+  {
+   "source": "I need a doctor",
+   "sourceLanguage": "en",
+   "targetLanguage": "it",
+   "target": "Ho bisogno di un medico"
+  },
+  {
+   "source": "Hello",
+   "sourceLanguage": "en",
+   "targetLanguage": "pt",
+   "target": "Olá"
+  },
+  {
+   "source": "Thank you",
+   "sourceLanguage": "en",
+   "targetLanguage": "pt",
+   "target": "Obrigado"
+  },
+  {
+   "source": "Goodbye",
+   "sourceLanguage": "en",
+   "targetLanguage": "pt",
+   "target": "Adeus"
+  },
+  {
+   "source": "Good morning",
+   "sourceLanguage": "en",
+   "targetLanguage": "pt",
+   "target": "Bom dia"
+  },
+  {
+   "source": "Good night",
+   "sourceLanguage": "en",
+   "targetLanguage": "pt",
+   "target": "Boa noite"
+  },
+  {
+   "source": "How are you?",
+   "sourceLanguage": "en",
+   "targetLanguage": "pt",
+   "target": "Como você está?"
+  },
+  {
+   "source": "I love you",
+   "sourceLanguage": "en",
+   "targetLanguage": "pt",
+   "target": "Eu te amo"
+  },
+  {
+   "source": "Yes",
+   "sourceLanguage": "en",
+   "targetLanguage": "pt",
+   "target": "Sim"
+  },
+  {
+   "source": "No",
+   "sourceLanguage": "en",
+   "targetLanguage": "pt",
+   "target": "Não"
+  },
+  {
+   "source": "Please",
+   "sourceLanguage": "en",
+   "targetLanguage": "pt",
+   "target": "Por favor"
+  },
+  {
+   "source": "Excuse me",
+   "sourceLanguage": "en",
+   "targetLanguage": "pt",
+   "target": "Com licença"
+  },
+  {
+   "source": "Where is the restroom?",
+   "sourceLanguage": "en",
+   "targetLanguage": "pt",
+   "target": "Onde fica o banheiro?"
+  },
+  {
+   "source": "How much is this?",
+   "sourceLanguage": "en",
+   "targetLanguage": "pt",
+   "target": "Quanto custa isto?"
+  },
+  {
+   "source": "I would like a coffee",
+   "sourceLanguage": "en",
+   "targetLanguage": "pt",
+   "target": "Eu gostaria de um café"
+  },
+  {
+   "source": "I don't understand",
+   "sourceLanguage": "en",
+   "targetLanguage": "pt",
+   "target": "Eu não entendo"
+  },
+  {
+   "source": "Can you help me?",
+   "sourceLanguage": "en",
+   "targetLanguage": "pt",
+   "target": "Você pode me ajudar?"
+  },
+  {
+   "source": "Welcome",
+   "sourceLanguage": "en",
+   "targetLanguage": "pt",
+   "target": "Bem-vindo"
+  },
+  {
+   "source": "I'm sorry",
+   "sourceLanguage": "en",
+   "targetLanguage": "pt",
+   "target": "Desculpe"
+  },
+  {
+   "source": "It's okay",
+   "sourceLanguage": "en",
+   "targetLanguage": "pt",
+   "target": "Está tudo bem"
+  },
+  {
+   "source": "See you later",
+   "sourceLanguage": "en",
+   "targetLanguage": "pt",
+   "target": "Até logo"
+  },
+  {
+   "source": "Nice to meet you",
+   "sourceLanguage": "en",
+   "targetLanguage": "pt",
+   "target": "Prazer em conhecer você"
+  },
+  {
+   "source": "Good luck",
+   "sourceLanguage": "en",
+   "targetLanguage": "pt",
+   "target": "Boa sorte"
+  },
+  {
+   "source": "What time is it now?",
+   "sourceLanguage": "en",
+   "targetLanguage": "pt",
+   "target": "Que horas são?"
+  },
+  {
+   "source": "This is delicious",
+   "sourceLanguage": "en",
+   "targetLanguage": "pt",
+   "target": "Isto está delicioso"
+  },
+  {
+   "source": "I need a doctor",
+   "sourceLanguage": "en",
+   "targetLanguage": "pt",
+   "target": "Preciso de um médico"
+  },
+  {
+   "source": "Hello",
+   "sourceLanguage": "en",
+   "targetLanguage": "ar",
+   "target": "مرحبًا"
+  },
+  {
+   "source": "Thank you",
+   "sourceLanguage": "en",
+   "targetLanguage": "ar",
+   "target": "شكرًا"
+  },
+  {
+   "source": "Goodbye",
+   "sourceLanguage": "en",
+   "targetLanguage": "ar",
+   "target": "وداعًا"
+  },
+  {
+   "source": "Good morning",
+   "sourceLanguage": "en",
+   "targetLanguage": "ar",
+   "target": "صباح الخير"
+  },
+  {
+   "source": "Good night",
+   "sourceLanguage": "en",
+   "targetLanguage": "ar",
+   "target": "تصبح على خير"
+  },
+  {
+   "source": "How are you?",
+   "sourceLanguage": "en",
+   "targetLanguage": "ar",
+   "target": "كيف حالك؟"
+  },
+  {
+   "source": "I love you",
+   "sourceLanguage": "en",
+   "targetLanguage": "ar",
+   "target": "أحبك"
+  },
+  {
+   "source": "Yes",
+   "sourceLanguage": "en",
+   "targetLanguage": "ar",
+   "target": "نعم"
+  },
+  {
+   "source": "No",
+   "sourceLanguage": "en",
+   "targetLanguage": "ar",
+   "target": "لا"
+  },
+  {
+   "source": "Please",
+   "sourceLanguage": "en",
+   "targetLanguage": "ar",
+   "target": "من فضلك"
+  },
+  {
+   "source": "Excuse me",
+   "sourceLanguage": "en",
+   "targetLanguage": "ar",
+   "target": "عذرًا"
+  },
+  {
+   "source": "Where is the restroom?",
+   "sourceLanguage": "en",
+   "targetLanguage": "ar",
+   "target": "أين الحمام؟"
+  },
+  {
+   "source": "How much is this?",
+   "sourceLanguage": "en",
+   "targetLanguage": "ar",
+   "target": "كم سعر هذا؟"
+  },
+  {
+   "source": "I would like a coffee",
+   "sourceLanguage": "en",
+   "targetLanguage": "ar",
+   "target": "أريد قهوة"
+  },
+  {
+   "source": "I don't understand",
+   "sourceLanguage": "en",
+   "targetLanguage": "ar",
+   "target": "لا أفهم"
+  },
+  {
+   "source": "Can you help me?",
+   "sourceLanguage": "en",
+   "targetLanguage": "ar",
+   "target": "هل يمكنك مساعدتي؟"
+  },
+  {
+   "source": "Welcome",
+   "sourceLanguage": "en",
+   "targetLanguage": "ar",
+   "target": "مرحبًا بك"
+  },
+  {
+   "source": "I'm sorry",
+   "sourceLanguage": "en",
+   "targetLanguage": "ar",
+   "target": "أنا آسف"
+  },
+  {
+   "source": "It's okay",
+   "sourceLanguage": "en",
+   "targetLanguage": "ar",
+   "target": "لا بأس"
+  },
+  {
+   "source": "See you later",
+   "sourceLanguage": "en",
+   "targetLanguage": "ar",
+   "target": "أراك لاحقًا"
+  },
+  {
+   "source": "Nice to meet you",
+   "sourceLanguage": "en",
+   "targetLanguage": "ar",
+   "target": "تشرفت بمعرفتك"
+  },
+  {
+   "source": "Good luck",
+   "sourceLanguage": "en",
+   "targetLanguage": "ar",
+   "target": "حظًا سعيدًا"
+  },
+  {
+   "source": "What time is it now?",
+   "sourceLanguage": "en",
+   "targetLanguage": "ar",
+   "target": "كم الساعة الآن؟"
+  },
+  {
+   "source": "This is delicious",
+   "sourceLanguage": "en",
+   "targetLanguage": "ar",
+   "target": "هذا لذيذ"
+  },
+  {
+   "source": "I need a doctor",
+   "sourceLanguage": "en",
+   "targetLanguage": "ar",
+   "target": "أحتاج إلى طبيب"
+  },
+  {
+   "source": "Hello",
+   "sourceLanguage": "en",
+   "targetLanguage": "th",
+   "target": "สวัสดี"
+  },
+  {
+   "source": "Thank you",
+   "sourceLanguage": "en",
+   "targetLanguage": "th",
+   "target": "ขอบคุณ"
+  },
+  {
+   "source": "Goodbye",
+   "sourceLanguage": "en",
+   "targetLanguage": "th",
+   "target": "ลาก่อน"
+  },
+  {
+   "source": "Good morning",
+   "sourceLanguage": "en",
+   "targetLanguage": "th",
+   "target": "สวัสดีตอนเช้า"
+  },
+  {
+   "source": "Good night",
+   "sourceLanguage": "en",
+   "targetLanguage": "th",
+   "target": "ราตรีสวัสดิ์"
+  },
+  {
+   "source": "How are you?",
+   "sourceLanguage": "en",
+   "targetLanguage": "th",
+   "target": "สบายดีไหม"
+  },
+  {
+   "source": "I love you",
+   "sourceLanguage": "en",
+   "targetLanguage": "th",
+   "target": "ฉันรักคุณ"
+  },
+  {
+   "source": "Yes",
+   "sourceLanguage": "en",
+   "targetLanguage": "th",
+   "target": "ใช่"
+  },
+  {
+   "source": "No",
+   "sourceLanguage": "en",
+   "targetLanguage": "th",
+   "target": "ไม่"
+  },
+  {
+   "source": "Please",
+   "sourceLanguage": "en",
+   "targetLanguage": "th",
+   "target": "กรุณา"
+  },
+  {
+   "source": "Excuse me",
+   "sourceLanguage": "en",
+   "targetLanguage": "th",
+   "target": "ขอโทษ"
+  },
+  {
+   "source": "Where is the restroom?",
+   "sourceLanguage": "en",
+   "targetLanguage": "th",
+   "target": "ห้องน้ำอยู่ที่ไหน"
+  },
+  {
+   "source": "How much is this?",
+   "sourceLanguage": "en",
+   "targetLanguage": "th",
+   "target": "ราคาเท่าไหร่"
+  },
+  {
+   "source": "I would like a coffee",
+   "sourceLanguage": "en",
+   "targetLanguage": "th",
+   "target": "ขอคาเฟ่หนึ่งแก้ว"
+  },
+  {
+   "source": "I don't understand",
+   "sourceLanguage": "en",
+   "targetLanguage": "th",
+   "target": "ฉันไม่เข้าใจ"
+  },
+  {
+   "source": "Can you help me?",
+   "sourceLanguage": "en",
+   "targetLanguage": "th",
+   "target": "คุณช่วยฉันได้ไหม"
+  },
+  {
+   "source": "Welcome",
+   "sourceLanguage": "en",
+   "targetLanguage": "th",
+   "target": "ยินดีต้อนรับ"
+  },
+  {
+   "source": "I'm sorry",
+   "sourceLanguage": "en",
+   "targetLanguage": "th",
+   "target": "ขอโทษ"
+  },
+  {
+   "source": "It's okay",
+   "sourceLanguage": "en",
+   "targetLanguage": "th",
+   "target": "ไม่เป็นไร"
+  },
+  {
+   "source": "See you later",
+   "sourceLanguage": "en",
+   "targetLanguage": "th",
+   "target": "แล้วพบกันใหม่"
+  },
+  {
+   "source": "Nice to meet you",
+   "sourceLanguage": "en",
+   "targetLanguage": "th",
+   "target": "ยินดีที่ได้รู้จัก"
+  },
+  {
+   "source": "Good luck",
+   "sourceLanguage": "en",
+   "targetLanguage": "th",
+   "target": "โชคดี"
+  },
+  {
+   "source": "What time is it now?",
+   "sourceLanguage": "en",
+   "targetLanguage": "th",
+   "target": "ตอนนี้กี่โมง"
+  },
+  {
+   "source": "This is delicious",
+   "sourceLanguage": "en",
+   "targetLanguage": "th",
+   "target": "อร่อยมาก"
+  },
+  {
+   "source": "I need a doctor",
+   "sourceLanguage": "en",
+   "targetLanguage": "th",
+   "target": "ฉันต้องการหมอ"
+  },
+  {
+   "source": "Hello",
+   "sourceLanguage": "en",
+   "targetLanguage": "vi",
+   "target": "Xin chào"
+  },
+  {
+   "source": "Thank you",
+   "sourceLanguage": "en",
+   "targetLanguage": "vi",
+   "target": "Cảm ơn"
+  },
+  {
+   "source": "Goodbye",
+   "sourceLanguage": "en",
+   "targetLanguage": "vi",
+   "target": "Tạm biệt"
+  },
+  {
+   "source": "Good morning",
+   "sourceLanguage": "en",
+   "targetLanguage": "vi",
+   "target": "Chào buổi sáng"
+  },
+  {
+   "source": "Good night",
+   "sourceLanguage": "en",
+   "targetLanguage": "vi",
+   "target": "Chúc ngủ ngon"
+  },
+  {
+   "source": "How are you?",
+   "sourceLanguage": "en",
+   "targetLanguage": "vi",
+   "target": "Bạn khỏe không?"
+  },
+  {
+   "source": "I love you",
+   "sourceLanguage": "en",
+   "targetLanguage": "vi",
+   "target": "Tôi yêu bạn"
+  },
+  {
+   "source": "Yes",
+   "sourceLanguage": "en",
+   "targetLanguage": "vi",
+   "target": "Vâng"
+  },
+  {
+   "source": "No",
+   "sourceLanguage": "en",
+   "targetLanguage": "vi",
+   "target": "Không"
+  },
+  {
+   "source": "Please",
+   "sourceLanguage": "en",
+   "targetLanguage": "vi",
+   "target": "Làm ơn"
+  },
+  {
+   "source": "Excuse me",
+   "sourceLanguage": "en",
+   "targetLanguage": "vi",
+   "target": "Xin lỗi"
+  },
+  {
+   "source": "Where is the restroom?",
+   "sourceLanguage": "en",
+   "targetLanguage": "vi",
+   "target": "Nhà vệ sinh ở đâu?"
+  },
+  {
+   "source": "How much is this?",
+   "sourceLanguage": "en",
+   "targetLanguage": "vi",
+   "target": "Cái này giá bao nhiêu?"
+  },
+  {
+   "source": "I would like a coffee",
+   "sourceLanguage": "en",
+   "targetLanguage": "vi",
+   "target": "Tôi muốn một ly cà phê"
+  },
+  {
+   "source": "I don't understand",
+   "sourceLanguage": "en",
+   "targetLanguage": "vi",
+   "target": "Tôi không hiểu"
+  },
+  {
+   "source": "Can you help me?",
+   "sourceLanguage": "en",
+   "targetLanguage": "vi",
+   "target": "Bạn có thể giúp tôi không?"
+  },
+  {
+   "source": "Welcome",
+   "sourceLanguage": "en",
+   "targetLanguage": "vi",
+   "target": "Chào mừng"
+  },
+  {
+   "source": "I'm sorry",
+   "sourceLanguage": "en",
+   "targetLanguage": "vi",
+   "target": "Tôi xin lỗi"
+  },
+  {
+   "source": "It's okay",
+   "sourceLanguage": "en",
+   "targetLanguage": "vi",
+   "target": "Không sao đâu"
+  },
+  {
+   "source": "See you later",
+   "sourceLanguage": "en",
+   "targetLanguage": "vi",
+   "target": "Hẹn gặp lại"
+  },
+  {
+   "source": "Nice to meet you",
+   "sourceLanguage": "en",
+   "targetLanguage": "vi",
+   "target": "Rất vui được gặp bạn"
+  },
+  {
+   "source": "Good luck",
+   "sourceLanguage": "en",
+   "targetLanguage": "vi",
+   "target": "Chúc may mắn"
+  },
+  {
+   "source": "What time is it now?",
+   "sourceLanguage": "en",
+   "targetLanguage": "vi",
+   "target": "Bây giờ là mấy giờ?"
+  },
+  {
+   "source": "This is delicious",
+   "sourceLanguage": "en",
+   "targetLanguage": "vi",
+   "target": "Món này ngon"
+  },
+  {
+   "source": "I need a doctor",
+   "sourceLanguage": "en",
+   "targetLanguage": "vi",
+   "target": "Tôi cần bác sĩ"
+  },
+  {
+   "source": "Hello",
+   "sourceLanguage": "en",
+   "targetLanguage": "tr",
+   "target": "Merhaba"
+  },
+  {
+   "source": "Thank you",
+   "sourceLanguage": "en",
+   "targetLanguage": "tr",
+   "target": "Teşekkürler"
+  },
+  {
+   "source": "Goodbye",
+   "sourceLanguage": "en",
+   "targetLanguage": "tr",
+   "target": "Hoşça kal"
+  },
+  {
+   "source": "Good morning",
+   "sourceLanguage": "en",
+   "targetLanguage": "tr",
+   "target": "Günaydın"
+  },
+  {
+   "source": "Good night",
+   "sourceLanguage": "en",
+   "targetLanguage": "tr",
+   "target": "İyi geceler"
+  },
+  {
+   "source": "How are you?",
+   "sourceLanguage": "en",
+   "targetLanguage": "tr",
+   "target": "Nasılsın?"
+  },
+  {
+   "source": "I love you",
+   "sourceLanguage": "en",
+   "targetLanguage": "tr",
+   "target": "Seni seviyorum"
+  },
+  {
+   "source": "Yes",
+   "sourceLanguage": "en",
+   "targetLanguage": "tr",
+   "target": "Evet"
+  },
+  {
+   "source": "No",
+   "sourceLanguage": "en",
+   "targetLanguage": "tr",
+   "target": "Hayır"
+  },
+  {
+   "source": "Please",
+   "sourceLanguage": "en",
+   "targetLanguage": "tr",
+   "target": "Lütfen"
+  },
+  {
+   "source": "Excuse me",
+   "sourceLanguage": "en",
+   "targetLanguage": "tr",
+   "target": "Affedersiniz"
+  },
+  {
+   "source": "Where is the restroom?",
+   "sourceLanguage": "en",
+   "targetLanguage": "tr",
+   "target": "Tuvalet nerede?"
+  },
+  {
+   "source": "How much is this?",
+   "sourceLanguage": "en",
+   "targetLanguage": "tr",
+   "target": "Bu ne kadar?"
+  },
+  {
+   "source": "I would like a coffee",
+   "sourceLanguage": "en",
+   "targetLanguage": "tr",
+   "target": "Bir kahve istiyorum"
+  },
+  {
+   "source": "I don't understand",
+   "sourceLanguage": "en",
+   "targetLanguage": "tr",
+   "target": "Anlamıyorum"
+  },
+  {
+   "source": "Can you help me?",
+   "sourceLanguage": "en",
+   "targetLanguage": "tr",
+   "target": "Bana yardım edebilir misin?"
+  },
+  {
+   "source": "Welcome",
+   "sourceLanguage": "en",
+   "targetLanguage": "tr",
+   "target": "Hoş geldin"
+  },
+  {
+   "source": "I'm sorry",
+   "sourceLanguage": "en",
+   "targetLanguage": "tr",
+   "target": "Özür dilerim"
+  },
+  {
+   "source": "It's okay",
+   "sourceLanguage": "en",
+   "targetLanguage": "tr",
+   "target": "Sorun değil"
+  },
+  {
+   "source": "See you later",
+   "sourceLanguage": "en",
+   "targetLanguage": "tr",
+   "target": "Sonra görüşürüz"
+  },
+  {
+   "source": "Nice to meet you",
+   "sourceLanguage": "en",
+   "targetLanguage": "tr",
+   "target": "Tanıştığımıza memnun oldum"
+  },
+  {
+   "source": "Good luck",
+   "sourceLanguage": "en",
+   "targetLanguage": "tr",
+   "target": "İyi şanslar"
+  },
+  {
+   "source": "What time is it now?",
+   "sourceLanguage": "en",
+   "targetLanguage": "tr",
+   "target": "Saat kaç?"
+  },
+  {
+   "source": "This is delicious",
+   "sourceLanguage": "en",
+   "targetLanguage": "tr",
+   "target": "Bu çok lezzetli"
+  },
+  {
+   "source": "I need a doctor",
+   "sourceLanguage": "en",
+   "targetLanguage": "tr",
+   "target": "Bir doktora ihtiyacım var"
+  },
+  {
+   "source": "Hello",
+   "sourceLanguage": "en",
+   "targetLanguage": "hi",
+   "target": "नमस्ते"
+  },
+  {
+   "source": "Thank you",
+   "sourceLanguage": "en",
+   "targetLanguage": "hi",
+   "target": "धन्यवाद"
+  },
+  {
+   "source": "Goodbye",
+   "sourceLanguage": "en",
+   "targetLanguage": "hi",
+   "target": "अलविदा"
+  },
+  {
+   "source": "Good morning",
+   "sourceLanguage": "en",
+   "targetLanguage": "hi",
+   "target": "सुप्रभात"
+  },
+  {
+   "source": "Good night",
+   "sourceLanguage": "en",
+   "targetLanguage": "hi",
+   "target": "शुभ रात्रि"
+  },
+  {
+   "source": "How are you?",
+   "sourceLanguage": "en",
+   "targetLanguage": "hi",
+   "target": "आप कैसे हैं?"
+  },
+  {
+   "source": "I love you",
+   "sourceLanguage": "en",
+   "targetLanguage": "hi",
+   "target": "मैं तुमसे प्यार करता हूँ"
+  },
+  {
+   "source": "Yes",
+   "sourceLanguage": "en",
+   "targetLanguage": "hi",
+   "target": "हाँ"
+  },
+  {
+   "source": "No",
+   "sourceLanguage": "en",
+   "targetLanguage": "hi",
+   "target": "नहीं"
+  },
+  {
+   "source": "Please",
+   "sourceLanguage": "en",
+   "targetLanguage": "hi",
+   "target": "कृपया"
+  },
+  {
+   "source": "Excuse me",
+   "sourceLanguage": "en",
+   "targetLanguage": "hi",
+   "target": "माफ़ कीजिए"
+  },
+  {
+   "source": "Where is the restroom?",
+   "sourceLanguage": "en",
+   "targetLanguage": "hi",
+   "target": "शौचालय कहाँ है?"
+  },
+  {
+   "source": "How much is this?",
+   "sourceLanguage": "en",
+   "targetLanguage": "hi",
+   "target": "यह कितने का है?"
+  },
+  {
+   "source": "I would like a coffee",
+   "sourceLanguage": "en",
+   "targetLanguage": "hi",
+   "target": "मुझे एक कॉफ़ी चाहिए"
+  },
+  {
+   "source": "I don't understand",
+   "sourceLanguage": "en",
+   "targetLanguage": "hi",
+   "target": "मैं समझ नहीं पाता"
+  },
+  {
+   "source": "Can you help me?",
+   "sourceLanguage": "en",
+   "targetLanguage": "hi",
+   "target": "क्या आप मेरी मदद कर सकते हैं?"
+  },
+  {
+   "source": "Welcome",
+   "sourceLanguage": "en",
+   "targetLanguage": "hi",
+   "target": "स्वागत है"
+  },
+  {
+   "source": "I'm sorry",
+   "sourceLanguage": "en",
+   "targetLanguage": "hi",
+   "target": "मुझे खेद है"
+  },
+  {
+   "source": "It's okay",
+   "sourceLanguage": "en",
+   "targetLanguage": "hi",
+   "target": "कोई बात नहीं"
+  },
+  {
+   "source": "See you later",
+   "sourceLanguage": "en",
+   "targetLanguage": "hi",
+   "target": "फिर मिलेंगे"
+  },
+  {
+   "source": "Nice to meet you",
+   "sourceLanguage": "en",
+   "targetLanguage": "hi",
+   "target": "आपसे मिलकर खुशी हुई"
+  },
+  {
+   "source": "Good luck",
+   "sourceLanguage": "en",
+   "targetLanguage": "hi",
+   "target": "शुभकामनाएँ"
+  },
+  {
+   "source": "What time is it now?",
+   "sourceLanguage": "en",
+   "targetLanguage": "hi",
+   "target": "अब कितने बजे हैं?"
+  },
+  {
+   "source": "This is delicious",
+   "sourceLanguage": "en",
+   "targetLanguage": "hi",
+   "target": "यह बहुत स्वादिष्ट है"
+  },
+  {
+   "source": "I need a doctor",
+   "sourceLanguage": "en",
+   "targetLanguage": "hi",
+   "target": "मुझे डॉक्टर की ज़रूरत है"
+  },
+  {
+   "source": "Hello",
+   "sourceLanguage": "en",
+   "targetLanguage": "id",
+   "target": "Halo"
+  },
+  {
+   "source": "Thank you",
+   "sourceLanguage": "en",
+   "targetLanguage": "id",
+   "target": "Terima kasih"
+  },
+  {
+   "source": "Goodbye",
+   "sourceLanguage": "en",
+   "targetLanguage": "id",
+   "target": "Selamat tinggal"
+  },
+  {
+   "source": "Good morning",
+   "sourceLanguage": "en",
+   "targetLanguage": "id",
+   "target": "Selamat pagi"
+  },
+  {
+   "source": "Good night",
+   "sourceLanguage": "en",
+   "targetLanguage": "id",
+   "target": "Selamat malam"
+  },
+  {
+   "source": "How are you?",
+   "sourceLanguage": "en",
+   "targetLanguage": "id",
+   "target": "Apa kabar?"
+  },
+  {
+   "source": "I love you",
+   "sourceLanguage": "en",
+   "targetLanguage": "id",
+   "target": "Aku cinta kamu"
+  },
+  {
+   "source": "Yes",
+   "sourceLanguage": "en",
+   "targetLanguage": "id",
+   "target": "Ya"
+  },
+  {
+   "source": "No",
+   "sourceLanguage": "en",
+   "targetLanguage": "id",
+   "target": "Tidak"
+  },
+  {
+   "source": "Please",
+   "sourceLanguage": "en",
+   "targetLanguage": "id",
+   "target": "Tolong"
+  },
+  {
+   "source": "Excuse me",
+   "sourceLanguage": "en",
+   "targetLanguage": "id",
+   "target": "Permisi"
+  },
+  {
+   "source": "Where is the restroom?",
+   "sourceLanguage": "en",
+   "targetLanguage": "id",
+   "target": "Di mana toilet?"
+  },
+  {
+   "source": "How much is this?",
+   "sourceLanguage": "en",
+   "targetLanguage": "id",
+   "target": "Berapa harganya?"
+  },
+  {
+   "source": "I would like a coffee",
+   "sourceLanguage": "en",
+   "targetLanguage": "id",
+   "target": "Saya mau kopi"
+  },
+  {
+   "source": "I don't understand",
+   "sourceLanguage": "en",
+   "targetLanguage": "id",
+   "target": "Saya tidak mengerti"
+  },
+  {
+   "source": "Can you help me?",
+   "sourceLanguage": "en",
+   "targetLanguage": "id",
+   "target": "Bisakah kamu membantu saya?"
+  },
+  {
+   "source": "Welcome",
+   "sourceLanguage": "en",
+   "targetLanguage": "id",
+   "target": "Selamat datang"
+  },
+  {
+   "source": "I'm sorry",
+   "sourceLanguage": "en",
+   "targetLanguage": "id",
+   "target": "Maaf"
+  },
+  {
+   "source": "It's okay",
+   "sourceLanguage": "en",
+   "targetLanguage": "id",
+   "target": "Tidak apa-apa"
+  },
+  {
+   "source": "See you later",
+   "sourceLanguage": "en",
+   "targetLanguage": "id",
+   "target": "Sampai jumpa"
+  },
+  {
+   "source": "Nice to meet you",
+   "sourceLanguage": "en",
+   "targetLanguage": "id",
+   "target": "Senang bertemu denganmu"
+  },
+  {
+   "source": "Good luck",
+   "sourceLanguage": "en",
+   "targetLanguage": "id",
+   "target": "Semoga berhasil"
+  },
+  {
+   "source": "What time is it now?",
+   "sourceLanguage": "en",
+   "targetLanguage": "id",
+   "target": "Jam berapa sekarang?"
+  },
+  {
+   "source": "This is delicious",
+   "sourceLanguage": "en",
+   "targetLanguage": "id",
+   "target": "Ini lezat"
+  },
+  {
+   "source": "I need a doctor",
+   "sourceLanguage": "en",
+   "targetLanguage": "id",
+   "target": "Saya butuh dokter"
+  },
+  {
+   "source": "Hello",
+   "sourceLanguage": "en",
+   "targetLanguage": "nl",
+   "target": "Hallo"
+  },
+  {
+   "source": "Thank you",
+   "sourceLanguage": "en",
+   "targetLanguage": "nl",
+   "target": "Dank je"
+  },
+  {
+   "source": "Goodbye",
+   "sourceLanguage": "en",
+   "targetLanguage": "nl",
+   "target": "Tot ziens"
+  },
+  {
+   "source": "Good morning",
+   "sourceLanguage": "en",
+   "targetLanguage": "nl",
+   "target": "Goedemorgen"
+  },
+  {
+   "source": "Good night",
+   "sourceLanguage": "en",
+   "targetLanguage": "nl",
+   "target": "Goedenacht"
+  },
+  {
+   "source": "How are you?",
+   "sourceLanguage": "en",
+   "targetLanguage": "nl",
+   "target": "Hoe gaat het?"
+  },
+  {
+   "source": "I love you",
+   "sourceLanguage": "en",
+   "targetLanguage": "nl",
+   "target": "Ik hou van je"
+  },
+  {
+   "source": "Yes",
+   "sourceLanguage": "en",
+   "targetLanguage": "nl",
+   "target": "Ja"
+  },
+  {
+   "source": "No",
+   "sourceLanguage": "en",
+   "targetLanguage": "nl",
+   "target": "Nee"
+  },
+  {
+   "source": "Please",
+   "sourceLanguage": "en",
+   "targetLanguage": "nl",
+   "target": "Alsjeblieft"
+  },
+  {
+   "source": "Excuse me",
+   "sourceLanguage": "en",
+   "targetLanguage": "nl",
+   "target": "Pardon"
+  },
+  {
+   "source": "Where is the restroom?",
+   "sourceLanguage": "en",
+   "targetLanguage": "nl",
+   "target": "Waar is het toilet?"
+  },
+  {
+   "source": "How much is this?",
+   "sourceLanguage": "en",
+   "targetLanguage": "nl",
+   "target": "Hoeveel kost dit?"
+  },
+  {
+   "source": "I would like a coffee",
+   "sourceLanguage": "en",
+   "targetLanguage": "nl",
+   "target": "Ik wil graag een koffie"
+  },
+  {
+   "source": "I don't understand",
+   "sourceLanguage": "en",
+   "targetLanguage": "nl",
+   "target": "Ik begrijp het niet"
+  },
+  {
+   "source": "Can you help me?",
+   "sourceLanguage": "en",
+   "targetLanguage": "nl",
+   "target": "Kun je me helpen?"
+  },
+  {
+   "source": "Welcome",
+   "sourceLanguage": "en",
+   "targetLanguage": "nl",
+   "target": "Welkom"
+  },
+  {
+   "source": "I'm sorry",
+   "sourceLanguage": "en",
+   "targetLanguage": "nl",
+   "target": "Het spijt me"
+  },
+  {
+   "source": "It's okay",
+   "sourceLanguage": "en",
+   "targetLanguage": "nl",
+   "target": "Het is goed"
+  },
+  {
+   "source": "See you later",
+   "sourceLanguage": "en",
+   "targetLanguage": "nl",
+   "target": "Tot later"
+  },
+  {
+   "source": "Nice to meet you",
+   "sourceLanguage": "en",
+   "targetLanguage": "nl",
+   "target": "Leuk je te ontmoeten"
+  },
+  {
+   "source": "Good luck",
+   "sourceLanguage": "en",
+   "targetLanguage": "nl",
+   "target": "Veel geluk"
+  },
+  {
+   "source": "What time is it now?",
+   "sourceLanguage": "en",
+   "targetLanguage": "nl",
+   "target": "Hoe laat is het?"
+  },
+  {
+   "source": "This is delicious",
+   "sourceLanguage": "en",
+   "targetLanguage": "nl",
+   "target": "Dit is heerlijk"
+  },
+  {
+   "source": "I need a doctor",
+   "sourceLanguage": "en",
+   "targetLanguage": "nl",
+   "target": "Ik heb een dokter nodig"
+  },
+  {
+   "source": "Hello",
+   "sourceLanguage": "en",
+   "targetLanguage": "pl",
+   "target": "Cześć"
+  },
+  {
+   "source": "Thank you",
+   "sourceLanguage": "en",
+   "targetLanguage": "pl",
+   "target": "Dziękuję"
+  },
+  {
+   "source": "Goodbye",
+   "sourceLanguage": "en",
+   "targetLanguage": "pl",
+   "target": "Do widzenia"
+  },
+  {
+   "source": "Good morning",
+   "sourceLanguage": "en",
+   "targetLanguage": "pl",
+   "target": "Dzień dobry"
+  },
+  {
+   "source": "Good night",
+   "sourceLanguage": "en",
+   "targetLanguage": "pl",
+   "target": "Dobranoc"
+  },
+  {
+   "source": "How are you?",
+   "sourceLanguage": "en",
+   "targetLanguage": "pl",
+   "target": "Jak się masz?"
+  },
+  {
+   "source": "I love you",
+   "sourceLanguage": "en",
+   "targetLanguage": "pl",
+   "target": "Kocham cię"
+  },
+  {
+   "source": "Yes",
+   "sourceLanguage": "en",
+   "targetLanguage": "pl",
+   "target": "Tak"
+  },
+  {
+   "source": "No",
+   "sourceLanguage": "en",
+   "targetLanguage": "pl",
+   "target": "Nie"
+  },
+  {
+   "source": "Please",
+   "sourceLanguage": "en",
+   "targetLanguage": "pl",
+   "target": "Proszę"
+  },
+  {
+   "source": "Excuse me",
+   "sourceLanguage": "en",
+   "targetLanguage": "pl",
+   "target": "Przepraszam"
+  },
+  {
+   "source": "Where is the restroom?",
+   "sourceLanguage": "en",
+   "targetLanguage": "pl",
+   "target": "Gdzie jest toaleta?"
+  },
+  {
+   "source": "How much is this?",
+   "sourceLanguage": "en",
+   "targetLanguage": "pl",
+   "target": "Ile to kosztuje?"
+  },
+  {
+   "source": "I would like a coffee",
+   "sourceLanguage": "en",
+   "targetLanguage": "pl",
+   "target": "Chciałbym kawę"
+  },
+  {
+   "source": "I don't understand",
+   "sourceLanguage": "en",
+   "targetLanguage": "pl",
+   "target": "Nie rozumiem"
+  },
+  {
+   "source": "Can you help me?",
+   "sourceLanguage": "en",
+   "targetLanguage": "pl",
+   "target": "Czy możesz mi pomóc?"
+  },
+  {
+   "source": "Welcome",
+   "sourceLanguage": "en",
+   "targetLanguage": "pl",
+   "target": "Witamy"
+  },
+  {
+   "source": "I'm sorry",
+   "sourceLanguage": "en",
+   "targetLanguage": "pl",
+   "target": "Przepraszam"
+  },
+  {
+   "source": "It's okay",
+   "sourceLanguage": "en",
+   "targetLanguage": "pl",
+   "target": "W porządku"
+  },
+  {
+   "source": "See you later",
+   "sourceLanguage": "en",
+   "targetLanguage": "pl",
+   "target": "Do zobaczenia"
+  },
+  {
+   "source": "Nice to meet you",
+   "sourceLanguage": "en",
+   "targetLanguage": "pl",
+   "target": "Miło cię poznać"
+  },
+  {
+   "source": "Good luck",
+   "sourceLanguage": "en",
+   "targetLanguage": "pl",
+   "target": "Powodzenia"
+  },
+  {
+   "source": "What time is it now?",
+   "sourceLanguage": "en",
+   "targetLanguage": "pl",
+   "target": "Która godzina?"
+  },
+  {
+   "source": "This is delicious",
+   "sourceLanguage": "en",
+   "targetLanguage": "pl",
+   "target": "To jest pyszne"
+  },
+  {
+   "source": "I need a doctor",
+   "sourceLanguage": "en",
+   "targetLanguage": "pl",
+   "target": "Potrzebuję lekarza"
+  },
+  {
+   "source": "Hello",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hant",
+   "target": "你好"
+  },
+  {
+   "source": "Thank you",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hant",
+   "target": "謝謝"
+  },
+  {
+   "source": "Goodbye",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hant",
+   "target": "再見"
+  },
+  {
+   "source": "Good morning",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hant",
+   "target": "早安"
+  },
+  {
+   "source": "Good night",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hant",
+   "target": "晚安"
+  },
+  {
+   "source": "How are you?",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hant",
+   "target": "你好嗎？"
+  },
+  {
+   "source": "I love you",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hant",
+   "target": "我愛你"
+  },
+  {
+   "source": "Yes",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hant",
+   "target": "是"
+  },
+  {
+   "source": "No",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hant",
+   "target": "不是"
+  },
+  {
+   "source": "Please",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hant",
+   "target": "請"
+  },
+  {
+   "source": "Excuse me",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hant",
+   "target": "不好意思"
+  },
+  {
+   "source": "Where is the restroom?",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hant",
+   "target": "洗手間在哪裡？"
+  },
+  {
+   "source": "How much is this?",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hant",
+   "target": "這個多少錢？"
+  },
+  {
+   "source": "I would like a coffee",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hant",
+   "target": "我想要一杯咖啡"
+  },
+  {
+   "source": "I don't understand",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hant",
+   "target": "我不明白"
+  },
+  {
+   "source": "Can you help me?",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hant",
+   "target": "你能幫我嗎？"
+  },
+  {
+   "source": "Welcome",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hant",
+   "target": "歡迎"
+  },
+  {
+   "source": "I'm sorry",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hant",
+   "target": "對不起"
+  },
+  {
+   "source": "It's okay",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hant",
+   "target": "沒關係"
+  },
+  {
+   "source": "See you later",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hant",
+   "target": "待會見"
+  },
+  {
+   "source": "Nice to meet you",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hant",
+   "target": "很高興認識你"
+  },
+  {
+   "source": "Good luck",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hant",
+   "target": "祝你好運"
+  },
+  {
+   "source": "What time is it now?",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hant",
+   "target": "現在幾點？"
+  },
+  {
+   "source": "This is delicious",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hant",
+   "target": "很好吃"
+  },
+  {
+   "source": "I need a doctor",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hant",
+   "target": "我需要醫生"
+  }
+ ],
+ "words": [
+  {
+   "source": "hello",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "你好"
+  },
+  {
+   "source": "world",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "世界"
+  },
+  {
+   "source": "good",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "好"
+  },
+  {
+   "source": "bad",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "坏"
+  },
+  {
+   "source": "yes",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "是"
+  },
+  {
+   "source": "no",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "不"
+  },
+  {
+   "source": "please",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "请"
+  },
+  {
+   "source": "thanks",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "谢谢"
+  },
+  {
+   "source": "sorry",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "对不起"
+  },
+  {
+   "source": "water",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "水"
+  },
+  {
+   "source": "food",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "食物"
+  },
+  {
+   "source": "coffee",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "咖啡"
+  },
+  {
+   "source": "tea",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "茶"
+  },
+  {
+   "source": "beer",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "啤酒"
+  },
+  {
+   "source": "wine",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "葡萄酒"
+  },
+  {
+   "source": "bread",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "面包"
+  },
+  {
+   "source": "rice",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "米饭"
+  },
+  {
+   "source": "apple",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "苹果"
+  },
+  {
+   "source": "book",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "书"
+  },
+  {
+   "source": "phone",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "手机"
+  },
+  {
+   "source": "computer",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "电脑"
+  },
+  {
+   "source": "cat",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "猫"
+  },
+  {
+   "source": "dog",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "狗"
+  },
+  {
+   "source": "friend",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "朋友"
+  },
+  {
+   "source": "family",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "家庭"
+  },
+  {
+   "source": "love",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "爱"
+  },
+  {
+   "source": "peace",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "和平"
+  },
+  {
+   "source": "house",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "房子"
+  },
+  {
+   "source": "room",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "房间"
+  },
+  {
+   "source": "hotel",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "酒店"
+  },
+  {
+   "source": "airport",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "机场"
+  },
+  {
+   "source": "station",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "车站"
+  },
+  {
+   "source": "train",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "火车"
+  },
+  {
+   "source": "bus",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "公共汽车"
+  },
+  {
+   "source": "car",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "汽车"
+  },
+  {
+   "source": "taxi",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "出租车"
+  },
+  {
+   "source": "doctor",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "医生"
+  },
+  {
+   "source": "hospital",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "医院"
+  },
+  {
+   "source": "medicine",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "药"
+  },
+  {
+   "source": "help",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "帮助"
+  },
+  {
+   "source": "money",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "钱"
+  },
+  {
+   "source": "price",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "价格"
+  },
+  {
+   "source": "shop",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "商店"
+  },
+  {
+   "source": "restaurant",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "餐厅"
+  },
+  {
+   "source": "menu",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "菜单"
+  },
+  {
+   "source": "morning",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "早上"
+  },
+  {
+   "source": "night",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "夜晚"
+  },
+  {
+   "source": "today",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "今天"
+  },
+  {
+   "source": "tomorrow",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "明天"
+  },
+  {
+   "source": "yesterday",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "昨天"
+  },
+  {
+   "source": "time",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "时间"
+  },
+  {
+   "source": "weather",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "天气"
+  },
+  {
+   "source": "sun",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "太阳"
+  },
+  {
+   "source": "rain",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "雨"
+  },
+  {
+   "source": "snow",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "雪"
+  },
+  {
+   "source": "beautiful",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "美丽"
+  },
+  {
+   "source": "happy",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "快乐"
+  },
+  {
+   "source": "sad",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "悲伤"
+  },
+  {
+   "source": "angry",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "生气"
+  },
+  {
+   "source": "tired",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "疲倦"
+  },
+  {
+   "source": "hungry",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "饥饿"
+  },
+  {
+   "source": "thirsty",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "口渴"
+  },
+  {
+   "source": "big",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "大"
+  },
+  {
+   "source": "small",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "小"
+  },
+  {
+   "source": "fast",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "快"
+  },
+  {
+   "source": "slow",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "慢"
+  },
+  {
+   "source": "new",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "新"
+  },
+  {
+   "source": "old",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "旧"
+  },
+  {
+   "source": "open",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "打开"
+  },
+  {
+   "source": "close",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "关闭"
+  },
+  {
+   "source": "hot",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "热"
+  },
+  {
+   "source": "cold",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "冷"
+  },
+  {
+   "source": "left",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "左"
+  },
+  {
+   "source": "right",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "右"
+  },
+  {
+   "source": "up",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "上"
+  },
+  {
+   "source": "down",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "下"
+  },
+  {
+   "source": "one",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "一"
+  },
+  {
+   "source": "two",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "二"
+  },
+  {
+   "source": "three",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "三"
+  },
+  {
+   "source": "four",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "四"
+  },
+  {
+   "source": "five",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "五"
+  },
+  {
+   "source": "ten",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "十"
+  },
+  {
+   "source": "hundred",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "百"
+  },
+  {
+   "source": "thousand",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "千"
+  },
+  {
+   "source": "yes please",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "好的，麻烦了"
+  },
+  {
+   "source": "how are you",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "你好吗"
+  },
+  {
+   "source": "what is this",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "这是什么"
+  },
+  {
+   "source": "good morning",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "早上好"
+  },
+  {
+   "source": "good night",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "晚安"
+  },
+  {
+   "source": "see you",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "再见"
+  },
+  {
+   "source": "i love you",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "我爱你"
+  },
+  {
+   "source": "i am hungry",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "我饿了"
+  },
+  {
+   "source": "i am thirsty",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "我渴了"
+  },
+  {
+   "source": "i need help",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "我需要帮助"
+  },
+  {
+   "source": "where is the restroom",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "洗手间在哪里"
+  },
+  {
+   "source": "how much is this",
+   "sourceLanguage": "en",
+   "targetLanguage": "zh-Hans",
+   "target": "这个多少钱"
+  }
+ ]
+}

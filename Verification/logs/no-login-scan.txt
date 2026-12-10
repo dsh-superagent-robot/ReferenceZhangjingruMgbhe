@@ -1,0 +1,5 @@
+Sources/Presentation/SettingsDetailScreens.swift:245:                        detailRowPTR("登录状态", "无需账号登录")
+Sources/Presentation/SettingsDetailScreens.swift:247:                    Text(verbatim: "本应用不创建账号，也不要求登录。设备信息仅用于在本机展示，不会上传。")
+Sources/Presentation/SettingsDetailScreens.swift:320:                            Text(verbatim: "翻译记录、收藏与偏好设置保存在本机。只有当你在“服务与密钥”中配置了云端服务后，翻译内容才会发送给对应的服务商完成翻译；密钥保存在系统钥匙串中。应用不需要账号登录，也不会上传通讯录、相册或其他无关数据。")
+Sources/Presentation/SettingsDetailScreens.swift:614:                            Text(verbatim: "随身翻译器是一款无需账号登录的多模态翻译应用。文本、相机、AR、语音与对话翻译均可在本机完成基础能力；配置云端服务后可获得更完整的翻译与 AI 体验。")
+Sources/Presentation/SettingsScreens.swift:413:            Text(verbatim: "无需账号登录，翻译数据保存在本机")

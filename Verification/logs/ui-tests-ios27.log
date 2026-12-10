@@ -1,0 +1,87 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project ReferenceZhangjingruMgbhe.xcodeproj -scheme ReferenceZhangjingruMgbhe -destination "platform=iOS Simulator,id=D9CE1FD2-6E6E-4076-9EA0-FF28D054AC71" -derivedDataPath build/DerivedData -resultBundlePath build/PTRios27Final2.xcresult "-only-testing:ReferenceZhangjingruMgbheUITests/PTRAppUITests/testPTROnboardingHasThreePagesAndPaywall"
+
+Writing result bundle at path:
+	/Users/bioc/rea-factory-workflow/projects/ReferenceZhangjingruMgbhe/build/PTRios27Final2.xcresult
+
+2026-12-10 12:58:35.713 xcodebuild[29599:29063500] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-10 12:58:39.060045+0800 ReferenceZhangjingruMgbheUITests-Runner[29607:29063684] [Default] Running tests...
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-10 12:58:42.669.
+Test Suite 'ReferenceZhangjingruMgbheUITests.xctest' started at 2026-12-10 12:58:42.671.
+Test Suite 'PTRAppUITests' started at 2026-12-10 12:58:42.671.
+Test Case '-[ReferenceZhangjingruMgbheUITests.PTRAppUITests testPTROnboardingHasThreePagesAndPaywall]' started.
+    t =     0.00s Start Test at 2026-12-10 12:58:42.673
+    t =     0.06s Set Up
+    t =     0.06s     Open com.translation.offline.mist
+    t =     0.06s         Launch com.translation.offline.mist
+2026-12-10 12:58:42.796 xcodebuild[29599:29063500] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-10 12:58:42.796 xcodebuild[29599:29063500] [MT] IDELaunchParametersSnapshot: no debugger version
+2026-12-10 12:58:42.829 xcodebuild[29599:29063500] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+objc[29607]: Class UIAccessibilityLoaderWebShared is implemented in both /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.1.434.0.wajl6d/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.0.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x106188398) and /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.1.434.0.wajl6d/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.0.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x1062c0310). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+    t =     0.94s             Setting up automation session
+    t =     2.89s             Wait for com.translation.offline.mist to idle
+    t =     5.12s Waiting 8.0s for StaticText (First Match) to exist
+    t =     6.19s     Checking `Expect predicate `existsNoRetry == 1` for object StaticText (First Match)`
+    t =     6.19s         Checking existence of `StaticText (First Match)`
+    t =     6.30s Find the Target Application 'com.translation.offline.mist'
+    t =     6.41s Added attachment named 'onboarding-1'
+    t =     6.41s Checking existence of `"继续" Button`
+    t =     6.48s Tap "继续" Button
+    t =     6.48s     Wait for com.translation.offline.mist to idle
+    t =     6.48s     Find the "继续" Button
+    t =     6.49s     Check for interrupting elements affecting "继续" Button
+    t =     6.52s     Synthesize event
+    t =     6.85s     Wait for com.translation.offline.mist to idle
+    t =     6.87s Waiting 4.0s for "你说的，写的，看到的" StaticText to exist
+    t =     7.95s     Checking `Expect predicate `existsNoRetry == 1` for object "你说的，写的，看到的" StaticText`
+    t =     7.95s         Checking existence of `"你说的，写的，看到的" StaticText`
+    t =     7.99s Find the Target Application 'com.translation.offline.mist'
+    t =     8.07s Added attachment named 'onboarding-2'
+    t =     8.07s Tap "继续" Button
+    t =     8.07s     Wait for com.translation.offline.mist to idle
+    t =     8.07s     Find the "继续" Button
+    t =     8.08s     Check for interrupting elements affecting "继续" Button
+    t =     8.09s     Synthesize event
+    t =     8.38s     Wait for com.translation.offline.mist to idle
+    t =     8.38s Waiting 4.0s for "以后再说" Button to exist
+    t =     9.46s     Checking `Expect predicate `existsNoRetry == 1` for object "以后再说" Button`
+    t =     9.46s         Checking existence of `"以后再说" Button`
+    t =     9.50s Checking existence of `"ptr.paywall.purchase" Button`
+    t =     9.51s Find the Target Application 'com.translation.offline.mist'
+    t =     9.59s Added attachment named 'onboarding-3-paywall'
+    t =     9.59s Tap "以后再说" Button
+    t =     9.59s     Wait for com.translation.offline.mist to idle
+    t =     9.59s     Find the "以后再说" Button
+    t =     9.60s     Check for interrupting elements affecting "ptr.onboarding.skip" Button
+    t =     9.61s     Synthesize event
+    t =     9.90s     Wait for com.translation.offline.mist to idle
+    t =    10.11s Waiting 5.0s for "ptr.home.translate" Button to exist
+    t =    11.18s     Checking `Expect predicate `existsNoRetry == 1` for object "ptr.home.translate" Button`
+    t =    11.18s         Checking existence of `"ptr.home.translate" Button`
+    t =    11.23s Find the Target Application 'com.translation.offline.mist'
+    t =    11.31s Added attachment named 'home'
+    t =    11.31s Tear Down
+Test Case '-[ReferenceZhangjingruMgbheUITests.PTRAppUITests testPTROnboardingHasThreePagesAndPaywall]' passed (11.541 seconds).
+Test Suite 'PTRAppUITests' passed at 2026-12-10 12:58:54.215.
+	 Executed 1 test, with 0 failures (0 unexpected) in 11.541 (11.544) seconds
+Test Suite 'ReferenceZhangjingruMgbheUITests.xctest' passed at 2026-12-10 12:58:54.219.
+	 Executed 1 test, with 0 failures (0 unexpected) in 11.541 (11.548) seconds
+Test Suite 'Selected tests' passed at 2026-12-10 12:58:54.220.
+	 Executed 1 test, with 0 failures (0 unexpected) in 11.541 (11.551) seconds
+2026-12-10 12:58:54.266 xcodebuild[29599:29063500] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-10 12:58:54.267 xcodebuild[29599:29063500] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-10 12:58:54.267 xcodebuild[29599:29063500] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-10 12:58:54.282 xcodebuild[29599:29063500] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-10 12:58:54.282 xcodebuild[29599:29063500] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-10 12:58:54.283 xcodebuild[29599:29063500] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-10 12:58:54.543 xcodebuild[29599:29063500] [MT] IDETestOperationsObserverDebug: 18.963 elapsed -- Testing started completed.
+2026-12-10 12:58:54.543 xcodebuild[29599:29063500] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-10 12:58:54.543 xcodebuild[29599:29063500] [MT] IDETestOperationsObserverDebug: 18.963 sec, +18.963 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/bioc/rea-factory-workflow/projects/ReferenceZhangjingruMgbhe/build/PTRios27Final2.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started

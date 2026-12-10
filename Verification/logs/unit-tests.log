@@ -1,0 +1,58 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project ReferenceZhangjingruMgbhe.xcodeproj -scheme ReferenceZhangjingruMgbhe -destination "platform=iOS Simulator,id=C77C9031-1D55-4C92-83DF-0300CFC22F42" -derivedDataPath build/DerivedData -resultBundlePath build/PTRUnitFinal2.xcresult "-only-testing:ReferenceZhangjingruMgbheTests"
+
+Writing result bundle at path:
+	/Users/bioc/rea-factory-workflow/projects/ReferenceZhangjingruMgbhe/build/PTRUnitFinal2.xcresult
+
+2026-12-10 12:54:54.459 xcodebuild[28639:29054268] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-10 12:54:56.077022+0800 ReferenceZhangjingruMgbhe[28644:29054448] [PPT] Error creating the CFMessagePort needed to communicate with PPT.
+2026-12-10 12:54:56.097068+0800 ReferenceZhangjingruMgbhe[28644:29054499] [xpc] unable to create XPCSession for service "com.apple.uiintelligencesupport.agent": 未能完成操作。（XPC.XPCRichError错误1。）; underlying error: Underlying connection was invalidated. Reason: failed at lookup with error 3 - No such process
+2026-12-10 12:54:56.161666+0800 ReferenceZhangjingruMgbhe[28644:29054504] [Error] -[MAXpcManager clearConnection:]: Connection invalid, checking connection
+2026-12-10 12:54:56.361553+0800 ReferenceZhangjingruMgbhe[28644:29054504] [asset] Failed to get sandbox extensions
+2026-12-10 12:54:56.363232+0800 ReferenceZhangjingruMgbhe[28644:29054499] [Default] Error enumerating all current transactions: Error Domain=ASDErrorDomain Code=509 "No active account" UserInfo={NSLocalizedDescription=No active account}
+2026-12-10 12:54:56.382177+0800 ReferenceZhangjingruMgbhe[28644:29054504] [Error] -[MAXpcManager clearConnection:]: Connection invalid, checking connection
+2026-12-10 12:54:56.382315+0800 ReferenceZhangjingruMgbhe[28644:29054504] [catalog] Query for com.apple.MobileAsset.VoiceServicesVocalizerVoice failed: 1
+2026-12-10 12:54:56.382588+0800 ReferenceZhangjingruMgbhe[28644:29054504] [Error] -[MAXpcManager clearConnection:]: Connection invalid, checking connection
+2026-12-10 12:54:56.382695+0800 ReferenceZhangjingruMgbhe[28644:29054504] [asset] #FactoryInstall Unable to query results, error: 1
+2026-12-10 12:54:56.390346+0800 ReferenceZhangjingruMgbhe[28644:29054504] [Error] -[MAXpcManager clearConnection:]: Connection invalid, checking connection
+2026-12-10 12:54:56.391217+0800 ReferenceZhangjingruMgbhe[28644:29054504] [Error] -[MAXpcManager clearConnection:]: Connection invalid, checking connection
+2026-12-10 12:54:56.391305+0800 ReferenceZhangjingruMgbhe[28644:29054504] [catalog] Query for com.apple.MobileAsset.VoiceServices.GryphonVoice failed: 1
+2026-12-10 12:54:56.391739+0800 ReferenceZhangjingruMgbhe[28644:29054504] [Error] -[MAXpcManager clearConnection:]: Connection invalid, checking connection
+2026-12-10 12:54:56.391855+0800 ReferenceZhangjingruMgbhe[28644:29054504] [catalog] Query for com.apple.MobileAsset.VoiceServices.CustomVoice failed: 1
+2026-12-10 12:54:56.393014+0800 ReferenceZhangjingruMgbhe[28644:29054504] [Error] -[MAXpcManager clearConnection:]: Connection invalid, checking connection
+2026-12-10 12:54:56.393096+0800 ReferenceZhangjingruMgbhe[28644:29054504] [catalog] Query for com.apple.MobileAsset.VoiceServices.GryphonVoice failed: 1
+Test Suite 'All tests' started at 2026-12-10 12:54:56.786.
+Test Suite 'ReferenceZhangjingruMgbheTests.xctest' started at 2026-12-10 12:54:56.786.
+Test Suite 'RecordsPTRRulesTests' started at 2026-12-10 12:54:56.786.
+Test Case '-[ReferenceZhangjingruMgbheTests.RecordsPTRRulesTests testPTRClearHistoryKeepsFavorites]' started.
+Test Case '-[ReferenceZhangjingruMgbheTests.RecordsPTRRulesTests testPTRClearHistoryKeepsFavorites]' passed (0.001 seconds).
+Test Case '-[ReferenceZhangjingruMgbheTests.RecordsPTRRulesTests testPTRDeleteMissingThrows]' started.
+Test Case '-[ReferenceZhangjingruMgbheTests.RecordsPTRRulesTests testPTRDeleteMissingThrows]' passed (0.001 seconds).
+Test Case '-[ReferenceZhangjingruMgbheTests.RecordsPTRRulesTests testPTRFileStorageRoundTripAndConflict]' started.
+Test Case '-[ReferenceZhangjingruMgbheTests.RecordsPTRRulesTests testPTRFileStorageRoundTripAndConflict]' passed (0.113 seconds).
+Test Case '-[ReferenceZhangjingruMgbheTests.RecordsPTRRulesTests testPTRLocalEngineTranslatesSupportedPhrase]' started.
+Test Case '-[ReferenceZhangjingruMgbheTests.RecordsPTRRulesTests testPTRLocalEngineTranslatesSupportedPhrase]' passed (0.000 seconds).
+Test Case '-[ReferenceZhangjingruMgbheTests.RecordsPTRRulesTests testPTRPDFExporterCreatesPDF]' started.
+Test Case '-[ReferenceZhangjingruMgbheTests.RecordsPTRRulesTests testPTRPDFExporterCreatesPDF]' passed (0.019 seconds).
+Test Case '-[ReferenceZhangjingruMgbheTests.RecordsPTRRulesTests testPTRSaveRejectsEmptySource]' started.
+Test Case '-[ReferenceZhangjingruMgbheTests.RecordsPTRRulesTests testPTRSaveRejectsEmptySource]' passed (0.000 seconds).
+Test Case '-[ReferenceZhangjingruMgbheTests.RecordsPTRRulesTests testPTRSaveTrimsAndAppends]' started.
+Test Case '-[ReferenceZhangjingruMgbheTests.RecordsPTRRulesTests testPTRSaveTrimsAndAppends]' passed (0.000 seconds).
+Test Suite 'RecordsPTRRulesTests' passed at 2026-12-10 12:54:56.923.
+	 Executed 7 tests, with 0 failures (0 unexpected) in 0.135 (0.137) seconds
+Test Suite 'ReferenceZhangjingruMgbheTests.xctest' passed at 2026-12-10 12:54:56.923.
+	 Executed 7 tests, with 0 failures (0 unexpected) in 0.135 (0.137) seconds
+Test Suite 'All tests' passed at 2026-12-10 12:54:56.923.
+	 Executed 7 tests, with 0 failures (0 unexpected) in 0.135 (0.138) seconds
+2026-12-10 12:54:56.938 xcodebuild[28639:29054268] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-10 12:54:56.938 xcodebuild[28639:29054268] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-10 12:54:57.212 xcodebuild[28639:29054268] [MT] IDETestOperationsObserverDebug: 2.818 elapsed -- Testing started completed.
+2026-12-10 12:54:57.212 xcodebuild[28639:29054268] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-10 12:54:57.212 xcodebuild[28639:29054268] [MT] IDETestOperationsObserverDebug: 2.818 sec, +2.818 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/bioc/rea-factory-workflow/projects/ReferenceZhangjingruMgbhe/build/PTRUnitFinal2.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started

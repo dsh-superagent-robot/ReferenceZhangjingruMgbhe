@@ -1,0 +1,11 @@
+Test Case '-[ReferenceZhangjingruMgbheUITests.PTRAppUITests testPTRARDemoFlow]' passed (10.760 seconds).
+Test Case '-[ReferenceZhangjingruMgbheUITests.PTRAppUITests testPTRCameraSampleOCR]' passed (14.073 seconds).
+Test Case '-[ReferenceZhangjingruMgbheUITests.PTRAppUITests testPTRChatAssistant]' passed (14.460 seconds).
+Test Case '-[ReferenceZhangjingruMgbheUITests.PTRAppUITests testPTRConversationManualFlow]' passed (19.485 seconds).
+Test Case '-[ReferenceZhangjingruMgbheUITests.PTRAppUITests testPTRDarkAppearance]' passed (11.305 seconds).
+Test Case '-[ReferenceZhangjingruMgbheUITests.PTRAppUITests testPTRDeepLinkHistory]' passed (10.593 seconds).
+Test Case '-[ReferenceZhangjingruMgbheUITests.PTRAppUITests testPTRMembershipCenter]' passed (12.023 seconds).
+Test Case '-[ReferenceZhangjingruMgbheUITests.PTRAppUITests testPTRNewsFlow]' passed (14.961 seconds).
+Test Case '-[ReferenceZhangjingruMgbheUITests.PTRAppUITests testPTROnboardingHasThreePagesAndPaywall]' passed (8.653 seconds).
+Test Case '-[ReferenceZhangjingruMgbheUITests.PTRAppUITests testPTRSettingsThemeAndPaywall]' passed (20.490 seconds).
+Test Case '-[ReferenceZhangjingruMgbheUITests.PTRAppUITests testPTRTextTranslationAndReadingMode]' passed (15.258 seconds).

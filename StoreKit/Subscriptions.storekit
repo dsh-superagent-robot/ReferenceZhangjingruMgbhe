@@ -1,0 +1,103 @@
+{
+  "identifier" : "5F7B1C2A-6D4E-4A8B-9C1D-2E3F4A5B6C7D",
+  "nonRenewingSubscriptions" : [
+
+  ],
+  "products" : [
+
+  ],
+  "settings" : {
+    "_askToBuyEnabled" : false,
+    "_billingGracePeriodEnabled" : false,
+    "_billingIssuesEnabled" : false,
+    "_disableDialogs" : false,
+    "_failTransactionsEnabled" : false,
+    "_locale" : "zh_CN",
+    "_storefront" : "CHN",
+    "_storeKitErrors" : [
+
+    ]
+  },
+  "subscriptionGroups" : [
+    {
+      "id" : "21510001",
+      "localizations" : [
+
+      ],
+      "name" : "随身翻译器会员",
+      "subscriptions" : [
+        {
+          "adHocOffers" : [
+
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "7.99",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "6740000001",
+          "introductoryOffer" : {
+            "internalID" : "6740000002",
+            "numberOfPeriods" : 1,
+            "paymentMode" : "free",
+            "subscriptionPeriod" : {
+              "unit" : "day",
+              "value" : 3
+            }
+          },
+          "localizations" : [
+            {
+              "description" : "每周自动续订，解锁全部高级功能。",
+              "displayName" : "周会员",
+              "locale" : "zh_CN"
+            },
+            {
+              "description" : "Weekly auto-renewing subscription with full access.",
+              "displayName" : "Weekly Advantage",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "com.translation.offline.mist.week.jr",
+          "recurringSubscriptionPeriod" : "P1W",
+          "referenceName" : "Weekly Advantage",
+          "subscriptionGroupID" : "21510001",
+          "type" : "RecurringSubscription"
+        },
+        {
+          "adHocOffers" : [
+
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "39.99",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "6740000003",
+          "localizations" : [
+            {
+              "description" : "每年自动续订，长期解锁全部高级功能。",
+              "displayName" : "年会员",
+              "locale" : "zh_CN"
+            },
+            {
+              "description" : "Yearly auto-renewing subscription with full access.",
+              "displayName" : "Yearly Advantage",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "com.translation.offline.mist.year.jr",
+          "recurringSubscriptionPeriod" : "P1Y",
+          "referenceName" : "Yearly Advantage",
+          "subscriptionGroupID" : "21510001",
+          "type" : "RecurringSubscription"
+        }
+      ]
+    }
+  ],
+  "version" : {
+    "major" : 3,
+    "minor" : 0
+  }
+}

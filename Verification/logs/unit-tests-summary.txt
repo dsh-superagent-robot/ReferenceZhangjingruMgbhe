@@ -1,0 +1,7 @@
+Test Case '-[ReferenceZhangjingruMgbheTests.RecordsPTRRulesTests testPTRClearHistoryKeepsFavorites]' passed (0.001 seconds).
+Test Case '-[ReferenceZhangjingruMgbheTests.RecordsPTRRulesTests testPTRDeleteMissingThrows]' passed (0.001 seconds).
+Test Case '-[ReferenceZhangjingruMgbheTests.RecordsPTRRulesTests testPTRFileStorageRoundTripAndConflict]' passed (0.113 seconds).
+Test Case '-[ReferenceZhangjingruMgbheTests.RecordsPTRRulesTests testPTRLocalEngineTranslatesSupportedPhrase]' passed (0.000 seconds).
+Test Case '-[ReferenceZhangjingruMgbheTests.RecordsPTRRulesTests testPTRPDFExporterCreatesPDF]' passed (0.019 seconds).
+Test Case '-[ReferenceZhangjingruMgbheTests.RecordsPTRRulesTests testPTRSaveRejectsEmptySource]' passed (0.000 seconds).
+Test Case '-[ReferenceZhangjingruMgbheTests.RecordsPTRRulesTests testPTRSaveTrimsAndAppends]' passed (0.000 seconds).

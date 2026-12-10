@@ -1,0 +1,83 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project ReferenceZhangjingruMgbhe.xcodeproj -scheme ReferenceZhangjingruMgbhe -destination "platform=iOS Simulator,id=48685AD7-DEF7-4DDD-9D97-DE0BBE399FC4" -derivedDataPath build/DerivedData -resultBundlePath build/PTRIPadFinal2.xcresult "-only-testing:ReferenceZhangjingruMgbheUITests/PTRAppUITests/testPTROnboardingHasThreePagesAndPaywall"
+
+Writing result bundle at path:
+	/Users/bioc/rea-factory-workflow/projects/ReferenceZhangjingruMgbhe/build/PTRIPadFinal2.xcresult
+
+2026-12-10 12:58:25.468 xcodebuild[29525:29062479] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-10 12:58:26.174402+0800 ReferenceZhangjingruMgbheUITests-Runner[29535:29062781] [Default] Running tests...
+Test Suite 'Selected tests' started at 2026-12-10 12:58:26.530.
+Test Suite 'ReferenceZhangjingruMgbheUITests.xctest' started at 2026-12-10 12:58:26.530.
+Test Suite 'PTRAppUITests' started at 2026-12-10 12:58:26.530.
+Test Case '-[ReferenceZhangjingruMgbheUITests.PTRAppUITests testPTROnboardingHasThreePagesAndPaywall]' started.
+    t =     0.00s Start Test at 2026-12-10 12:58:26.531
+    t =     0.03s Set Up
+    t =     0.03s     Open com.translation.offline.mist
+    t =     0.03s         Launch com.translation.offline.mist
+2026-12-10 12:58:26.762 xcodebuild[29525:29062479] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-10 12:58:26.762 xcodebuild[29525:29062479] [MT] IDELaunchParametersSnapshot: no debugger version
+2026-12-10 12:58:26.792 xcodebuild[29525:29062479] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+    t =     0.64s             Setting up automation session
+    t =     0.94s             Wait for com.translation.offline.mist to idle
+    t =     2.12s Waiting 8.0s for StaticText (First Match) to exist
+    t =     3.19s     Checking `Expect predicate `existsNoRetry == 1` for object StaticText (First Match)`
+    t =     3.19s         Checking existence of `StaticText (First Match)`
+    t =     3.24s Find the Target Application 'com.translation.offline.mist'
+    t =     3.31s Added attachment named 'onboarding-1'
+    t =     3.31s Checking existence of `"继续" Button`
+    t =     3.33s Tap "继续" Button
+    t =     3.33s     Wait for com.translation.offline.mist to idle
+    t =     3.33s     Find the "继续" Button
+    t =     3.34s     Check for interrupting elements affecting "继续" Button
+    t =     3.34s     Synthesize event
+    t =     3.63s     Wait for com.translation.offline.mist to idle
+    t =     3.64s Waiting 4.0s for "你说的，写的，看到的" StaticText to exist
+    t =     4.72s     Checking `Expect predicate `existsNoRetry == 1` for object "你说的，写的，看到的" StaticText`
+    t =     4.72s         Checking existence of `"你说的，写的，看到的" StaticText`
+    t =     4.75s Find the Target Application 'com.translation.offline.mist'
+    t =     4.83s Added attachment named 'onboarding-2'
+    t =     4.83s Tap "继续" Button
+    t =     4.83s     Wait for com.translation.offline.mist to idle
+    t =     4.83s     Find the "继续" Button
+    t =     4.84s     Check for interrupting elements affecting "继续" Button
+    t =     4.85s     Synthesize event
+    t =     5.14s     Wait for com.translation.offline.mist to idle
+    t =     5.14s Waiting 4.0s for "以后再说" Button to exist
+    t =     6.21s     Checking `Expect predicate `existsNoRetry == 1` for object "以后再说" Button`
+    t =     6.21s         Checking existence of `"以后再说" Button`
+    t =     6.24s Checking existence of `"ptr.paywall.purchase" Button`
+    t =     6.26s Find the Target Application 'com.translation.offline.mist'
+    t =     6.33s Added attachment named 'onboarding-3-paywall'
+    t =     6.33s Tap "以后再说" Button
+    t =     6.33s     Wait for com.translation.offline.mist to idle
+    t =     6.33s     Find the "以后再说" Button
+    t =     6.34s     Check for interrupting elements affecting "ptr.onboarding.skip" Button
+    t =     6.34s     Synthesize event
+    t =     6.63s     Wait for com.translation.offline.mist to idle
+    t =     6.72s Waiting 5.0s for "ptr.home.translate" Button to exist
+    t =     7.80s     Checking `Expect predicate `existsNoRetry == 1` for object "ptr.home.translate" Button`
+    t =     7.80s         Checking existence of `"ptr.home.translate" Button`
+    t =     7.85s Find the Target Application 'com.translation.offline.mist'
+    t =     7.92s Added attachment named 'home'
+    t =     7.92s Tear Down
+Test Case '-[ReferenceZhangjingruMgbheUITests.PTRAppUITests testPTROnboardingHasThreePagesAndPaywall]' passed (8.159 seconds).
+Test Suite 'PTRAppUITests' passed at 2026-12-10 12:58:34.690.
+	 Executed 1 test, with 0 failures (0 unexpected) in 8.159 (8.160) seconds
+Test Suite 'ReferenceZhangjingruMgbheUITests.xctest' passed at 2026-12-10 12:58:34.691.
+	 Executed 1 test, with 0 failures (0 unexpected) in 8.159 (8.161) seconds
+Test Suite 'Selected tests' passed at 2026-12-10 12:58:34.691.
+	 Executed 1 test, with 0 failures (0 unexpected) in 8.159 (8.161) seconds
+2026-12-10 12:58:34.725 xcodebuild[29525:29062479] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-10 12:58:34.727 xcodebuild[29525:29062479] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-10 12:58:34.738 xcodebuild[29525:29062479] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-10 12:58:34.739 xcodebuild[29525:29062479] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-10 12:58:35.008 xcodebuild[29525:29062479] [MT] IDETestOperationsObserverDebug: 9.584 elapsed -- Testing started completed.
+2026-12-10 12:58:35.008 xcodebuild[29525:29062479] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-10 12:58:35.008 xcodebuild[29525:29062479] [MT] IDETestOperationsObserverDebug: 9.584 sec, +9.584 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/bioc/rea-factory-workflow/projects/ReferenceZhangjingruMgbhe/build/PTRIPadFinal2.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started
