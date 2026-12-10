@@ -1,0 +1,396 @@
+{
+  "sourceCommit": "1535855ec49dd0905bd48f2d640955164dd9ec6c",
+  "generatedAt": "2026-12-10T12:56:00+08:00",
+  "environment": {
+    "xcode": "27.1 (27A9275)",
+    "swift": "6.4 (Swift 6 language mode, strict concurrency)",
+    "deploymentTarget": "iOS 16.6",
+    "iphoneSimulator": "iPhone 16 Pro, iOS 18.2",
+    "ios27Simulator": "iPhone 17 Pro, iOS 27.0",
+    "ipadSimulator": "iPad Air 11-inch (M2), iOS 18.2"
+  },
+  "checks": [
+    {
+      "id": "build-debug",
+      "kind": "build",
+      "requirement": "计划 J 工程可通过 Xcode 构建 Debug 版本",
+      "status": "passed",
+      "evidence": ["Verification/logs/build-debug.log"]
+    },
+    {
+      "id": "build-release",
+      "kind": "build",
+      "requirement": "计划 J 工程可通过 Xcode 构建 Release 版本",
+      "status": "passed",
+      "evidence": ["Verification/logs/build-release.log"]
+    },
+    {
+      "id": "unit-rules-storage",
+      "kind": "test",
+      "requirement": "记录校验规则、带版本原子文件存储与冲突检测",
+      "status": "passed",
+      "evidence": ["Verification/logs/unit-tests.log"]
+    },
+    {
+      "id": "unit-pdf",
+      "kind": "test",
+      "requirement": "PDF 导出生成有效 PDF 文件",
+      "status": "passed",
+      "evidence": ["Verification/logs/unit-tests.log"]
+    },
+    {
+      "id": "no-account-login",
+      "kind": "review",
+      "requirement": "不提供账号登录、注册或第三方登录入口",
+      "status": "passed",
+      "evidence": ["Verification/logs/no-login-scan.txt"]
+    },
+    {
+      "id": "route-onboarding",
+      "kind": "route",
+      "requirement": "首次引导与订阅页合计最多 3 页",
+      "entry": "首次启动应用",
+      "expectedTarget": "3 页以内引导流程，含订阅页",
+      "observedTarget": "3 页：功能引导 2 页 + 订阅页 1 页；可关闭并进入首页",
+      "status": "passed",
+      "evidence": [
+        "Verification/logs/ui-tests-iphone.log",
+        "Verification/screenshots/onboarding-1.png",
+        "Verification/screenshots/onboarding-2.png",
+        "Verification/screenshots/onboarding-3-paywall.png"
+      ]
+    },
+    {
+      "id": "route-paywall-fullscreen",
+      "kind": "route",
+      "requirement": "从会员中心进入的订阅页必须全屏覆盖并有关闭入口",
+      "entry": "会员中心 → 查看订阅方案；首页会员图标",
+      "expectedTarget": "全屏订阅页，关闭后返回发起页面",
+      "observedTarget": "fullScreenCover 全屏订阅页；关闭后返回会员中心/首页",
+      "status": "passed",
+      "evidence": [
+        "Verification/logs/ui-tests-iphone.log",
+        "Verification/screenshots/membership.png",
+        "Verification/screenshots/membership-paywall.png",
+        "Verification/screenshots/paywall.png"
+      ]
+    },
+    {
+      "id": "route-text-translation",
+      "kind": "route",
+      "requirement": "首页文本翻译入口进入真实翻译页面",
+      "entry": "首页 → 文本卡片",
+      "expectedTarget": "文本翻译页（语言栏、输入卡、底部操作栏）",
+      "observedTarget": "文本翻译页，语言栏/输入卡/底部翻译按钮均存在",
+      "status": "passed",
+      "evidence": [
+        "Verification/logs/ui-tests-iphone.log",
+        "Verification/screenshots/translate-input.png"
+      ]
+    },
+    {
+      "id": "output-text-translation",
+      "kind": "output",
+      "requirement": "中文 → 英语翻译并自动写入历史记录",
+      "input": "你好，很高兴认识你",
+      "output": "Hello, nice to meet you",
+      "status": "passed",
+      "evidence": [
+        "Verification/logs/ui-tests-iphone.log",
+        "Verification/screenshots/translate-result.png"
+      ]
+    },
+    {
+      "id": "route-history-reading",
+      "kind": "route",
+      "requirement": "历史记录 → 阅读模式，返回后恢复列表状态",
+      "entry": "侧边栏 → 历史记录 → 记录行",
+      "expectedTarget": "阅读模式页，含原文/译文与行内操作",
+      "observedTarget": "阅读模式页显示两段内容、复制/收藏/删除/分享/朗读操作；返回后回到历史记录",
+      "status": "passed",
+      "evidence": [
+        "Verification/logs/ui-tests-iphone.log",
+        "Verification/screenshots/history.png",
+        "Verification/screenshots/reading-mode.png"
+      ]
+    },
+    {
+      "id": "navigation-single-back",
+      "kind": "route",
+      "requirement": "二级页面只显示一套顶部导航、一个可见返回入口，且隐藏系统导航栏",
+      "entry": "主题、语言、阅读模式、新闻详情等二级页面",
+      "expectedTarget": "1 个自定义返回按钮，系统 NavigationBar 数量为 0",
+      "observedTarget": "UI 测试断言 ptr.back 数量为 1、navigationBars 数量为 0",
+      "status": "passed",
+      "evidence": ["Verification/logs/ui-tests-iphone.log"]
+    },
+    {
+      "id": "route-camera-ocr",
+      "kind": "route",
+      "requirement": "相机翻译支持示例/相册导入并进入裁剪、识别与结果流程",
+      "entry": "侧边栏 → 相机翻译 → 使用示例图片",
+      "expectedTarget": "裁剪页 → 翻译结果面板",
+      "observedTarget": "裁剪页显示四角裁剪框；点击翻译后弹出结果面板并显示三行译文",
+      "status": "passed",
+      "evidence": [
+        "Verification/logs/ui-tests-iphone.log",
+        "Verification/screenshots/camera-unavailable.png",
+        "Verification/screenshots/camera-crop.png",
+        "Verification/screenshots/camera-result.png"
+      ]
+    },
+    {
+      "id": "output-camera-ocr",
+      "kind": "output",
+      "requirement": "相机路径完成裁剪、OCR、翻译并写入历史",
+      "output": "Hello, nice to meet you / Excuse me, where is the restroom? / The weather is lovely today",
+      "status": "passed",
+      "evidence": [
+        "Verification/logs/ui-tests-iphone.log",
+        "Verification/screenshots/camera-result.png"
+      ]
+    },
+    {
+      "id": "route-ar-demo",
+      "kind": "route",
+      "requirement": "AR 实时翻译页面与不支持设备时的演示/引导路径",
+      "entry": "侧边栏 → AR 实时翻译 → 查看演示卡片",
+      "expectedTarget": "AR 不支持提示 + 演示识别卡片",
+      "observedTarget": "显示设备不支持提示与演示卡片；点击翻译后显示英文译文",
+      "status": "passed",
+      "evidence": [
+        "Verification/logs/ui-tests-iphone.log",
+        "Verification/screenshots/ar-unsupported.png",
+        "Verification/screenshots/ar-demo-card.png",
+        "Verification/screenshots/ar-translated.png"
+      ]
+    },
+    {
+      "id": "route-chat",
+      "kind": "route",
+      "requirement": "AI 助手空态、建议词、流式回复与重置对话",
+      "entry": "侧边栏 → AI 助手 → 点击建议词",
+      "expectedTarget": "流式回答气泡与追问建议",
+      "observedTarget": "本地智能返回翻译结果；重置确认后回到空态",
+      "status": "passed",
+      "evidence": [
+        "Verification/logs/ui-tests-iphone.log",
+        "Verification/screenshots/chat-empty.png",
+        "Verification/screenshots/chat-answer.png"
+      ]
+    },
+    {
+      "id": "route-conversation",
+      "kind": "route",
+      "requirement": "对话翻译支持模式选择、双向语言与消息翻译",
+      "entry": "设置切源语言英语 → 侧边栏对话翻译 → 手动模式 → 输入 Hello",
+      "expectedTarget": "对话模式选择层与对话消息区",
+      "observedTarget": "手动模式对话产生 Hello → 你好 的翻译气泡",
+      "status": "passed",
+      "evidence": [
+        "Verification/logs/ui-tests-iphone.log",
+        "Verification/screenshots/conversation-mode.png",
+        "Verification/screenshots/conversation-translated.png"
+      ]
+    },
+    {
+      "id": "route-news",
+      "kind": "route",
+      "requirement": "新闻频道选择、新闻流与文章详情",
+      "entry": "侧边栏 → 新闻阅读 → 选择频道 → 文章",
+      "expectedTarget": "频道页 → 新闻列表 → 文章详情",
+      "observedTarget": "选择频道后显示示例新闻列表；打开文章后显示标题与正文",
+      "status": "passed",
+      "evidence": [
+        "Verification/logs/ui-tests-iphone.log",
+        "Verification/screenshots/news-empty.png",
+        "Verification/screenshots/news-feed.png",
+        "Verification/screenshots/news-article.png"
+      ]
+    },
+    {
+      "id": "route-settings-theme-language",
+      "kind": "route",
+      "requirement": "设置中的主题、深色模式与语言选择",
+      "entry": "设置 → 主题；设置 → 翻译语言",
+      "expectedTarget": "主题页（经典蓝/橘韵/外观模式）与语言列表",
+      "observedTarget": "主题切换为橘韵、深色模式生效；语言列表可选择英语",
+      "status": "passed",
+      "evidence": [
+        "Verification/logs/ui-tests-iphone.log",
+        "Verification/screenshots/settings.png",
+        "Verification/screenshots/theme-tangerine.png",
+        "Verification/screenshots/theme-dark.png",
+        "Verification/screenshots/settings-dark.png",
+        "Verification/screenshots/language-list.png"
+      ]
+    },
+    {
+      "id": "route-deeplink",
+      "kind": "route",
+      "requirement": "URL Scheme 深链分发到对应页面",
+      "entry": "portabletranslator://translation",
+      "expectedTarget": "历史记录页",
+      "observedTarget": "启动参数解析后进入历史记录页",
+      "status": "passed",
+      "evidence": [
+        "Verification/logs/ui-tests-iphone.log",
+        "Verification/screenshots/deeplink-history.png"
+      ]
+    },
+    {
+      "id": "platform-ipad",
+      "kind": "route",
+      "requirement": "iPad 分栏布局可启动并完成引导/首页",
+      "entry": "iPad 首次启动 → 跳过引导",
+      "expectedTarget": "固定侧边栏 + 内容区分栏布局",
+      "observedTarget": "iPad 引导与首页测试通过，侧边栏与内容区同时显示",
+      "status": "passed",
+      "evidence": [
+        "Verification/logs/ui-tests-ipad.log",
+        "Verification/screenshots/ipad-onboarding-1.png",
+        "Verification/screenshots/ipad-home.png"
+      ]
+    },
+    {
+      "id": "platform-ios27",
+      "kind": "route",
+      "requirement": "新系统版本（iOS 27）可启动并完成引导/首页",
+      "entry": "iOS 27 模拟器首次启动 → 跳过引导",
+      "expectedTarget": "引导与首页正常显示",
+      "observedTarget": "iOS 27 模拟器引导与首页测试通过",
+      "status": "passed",
+      "evidence": [
+        "Verification/logs/ui-tests-ios27.log",
+        "Verification/screenshots/ios27-onboarding-1.png",
+        "Verification/screenshots/ios27-home.png"
+      ]
+    },
+    {
+      "id": "visual-home",
+      "kind": "visual",
+      "requirement": "首页布局、层级、文案与内容可见性",
+      "page": "首页",
+      "state": "已加载，含语言卡与功能网格",
+      "status": "unverified",
+      "aspects": {
+        "layout": "unverified",
+        "typography": "unverified",
+        "icons": "unverified",
+        "contentVisibility": "unverified"
+      },
+      "reason": "当前执行环境的模型无法读取图片；已由 UI 测试与 OCR 辅助确认元素存在，但不能代替人工视觉验收。",
+      "evidence": ["Verification/screenshots/home.png"]
+    },
+    {
+      "id": "visual-translation-result",
+      "kind": "visual",
+      "requirement": "译文结果卡、语境信息、免责声明与操作栏",
+      "page": "文本翻译",
+      "state": "已翻译：你好，很高兴认识你",
+      "status": "unverified",
+      "aspects": {
+        "layout": "unverified",
+        "typography": "unverified",
+        "icons": "unverified",
+        "contentVisibility": "unverified"
+      },
+      "reason": "无法读取图片，视觉细节需人工复核；文本存在性由 UI 测试与 OCR 辅助确认。",
+      "evidence": [
+        "Verification/screenshots/translate-input.png",
+        "Verification/screenshots/translate-result.png"
+      ]
+    },
+    {
+      "id": "visual-paywall",
+      "kind": "visual",
+      "requirement": "全屏订阅页、方案卡片与关闭入口",
+      "page": "订阅页",
+      "state": "从首页会员图标进入",
+      "status": "unverified",
+      "aspects": {
+        "layout": "unverified",
+        "typography": "unverified",
+        "icons": "unverified",
+        "contentVisibility": "unverified"
+      },
+      "reason": "无法读取图片；全屏呈现与关闭行为已通过 UI 测试和截图记录，视觉质量需人工复核。",
+      "evidence": ["Verification/screenshots/paywall.png"]
+    },
+    {
+      "id": "visual-dark-theme",
+      "kind": "visual",
+      "requirement": "深色模式与主题切换后文字对比度/内容可见性",
+      "page": "设置、主题",
+      "state": "深色模式 + 橘韵主题",
+      "status": "unverified",
+      "aspects": {
+        "layout": "unverified",
+        "typography": "unverified",
+        "icons": "unverified",
+        "contentVisibility": "unverified"
+      },
+      "reason": "无法查看图片。已提高次级文字 alpha 至可读范围并用 OCR 复核存在性，但仍需人工视觉检查。",
+      "evidence": [
+        "Verification/screenshots/settings-dark.png",
+        "Verification/screenshots/theme-dark.png"
+      ]
+    },
+    {
+      "id": "visual-camera-ar-chat-news",
+      "kind": "visual",
+      "requirement": "相机结果面板、AR 卡片、聊天气泡与新闻卡片布局",
+      "page": "相机、AR、AI 助手、新闻",
+      "state": "功能路径完成后的稳定状态",
+      "status": "unverified",
+      "aspects": {
+        "layout": "unverified",
+        "typography": "unverified",
+        "icons": "unverified",
+        "contentVisibility": "unverified"
+      },
+      "reason": "当前环境无法读取图片；截图仅供人工复核，不能据此宣称视觉验收通过。",
+      "evidence": [
+        "Verification/screenshots/camera-result.png",
+        "Verification/screenshots/ar-demo-card.png",
+        "Verification/screenshots/chat-answer.png",
+        "Verification/screenshots/news-feed.png"
+      ]
+    },
+    {
+      "id": "real-device-hardware",
+      "kind": "visual",
+      "requirement": "真实摄像头、AR、麦克风与系统语音在真机上的表现",
+      "page": "相机、AR、语音对话",
+      "state": "模拟器无摄像头/AR 硬件",
+      "status": "unverified",
+      "aspects": {
+        "layout": "unverified",
+        "typography": "unverified",
+        "icons": "unverified",
+        "contentVisibility": "unverified"
+      },
+      "reason": "模拟器无法验证真实相机、ARKit 与麦克风；已实现代码路径并用示例图片验证 OCR/裁剪/翻译链路，真机仍需复验。",
+      "evidence": [
+        "Verification/screenshots/camera-unavailable.png",
+        "Verification/screenshots/ar-unsupported.png"
+      ]
+    },
+    {
+      "id": "apple-watch-target",
+      "kind": "review",
+      "requirement": "需求文档第 16 章的 Apple Watch 独立目标与 Complication",
+      "status": "unverified",
+      "reason": "本次交付未包含 watchOS target；环境无 watchOS 模拟器运行时，且该部分需要独立工程配置与真机验证。",
+      "evidence": ["阶段四校验报告.md"]
+    },
+    {
+      "id": "shareplay-integration",
+      "kind": "review",
+      "requirement": "FaceTime/SharePlay 系统通话翻译",
+      "status": "unverified",
+      "reason": "系统群组会话权限（com.apple.developer.group-session）未配置；已提供应用内演示与状态界面，不能作为系统集成完成。",
+      "evidence": ["阶段四校验报告.md"]
+    }
+  ]
+}
